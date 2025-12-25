@@ -1,0 +1,61 @@
+{
+  "data": [
+    {
+      "symbol": "META",
+      "year": 2024,
+      "month": 1,
+      "change": -319109,
+      "mspr": -38.71728
+    },
+    {
+      "symbol": "META",
+      "year": 2024,
+      "month": 2,
+      "change": -1873067,
+      "mspr": -23.57163
+    },
+    {
+      "symbol": "META",
+      "year": 2024,
+      "month": 3,
+      "change": -1207214,
+      "mspr": -25.10336
+    },
+    {
+      "symbol": "META",
+      "year": 2024,
+      "month": 4,
+      "change": -38005,
+      "mspr": -37.652946
+    },
+    {
+      "symbol": "META",
+      "year": 2024,
+      "month": 5,
+      "change": -224416,
+      "mspr": -40.69075
+    },
+    {
+      "symbol": "META",
+      "year": 2024,
+      "month": 6,
+      "change": -203035,
+      "mspr": -93.49945
+    },
+    {
+      "symbol": "META",
+      "year": 2024,
+      "month": 7,
+      "change": -165299,
+      "mspr": -100
+    },
+    {
+      "symbol": "META",
+      "year": 2024,
+      "month": 8,
+      "change": -428797,
+      "mspr": -21.13553
+    }
+  ],
+  "symbol": "META"
+}

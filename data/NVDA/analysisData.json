@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614845,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 24.6852
+  },
+  {
+    "timestamp": 1766614785,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 83.6382
+  },
+  {
+    "timestamp": 1766614725,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 46.0044
+  },
+  {
+    "timestamp": 1766614665,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 93.1938
+  },
+  {
+    "timestamp": 1766614605,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 2.1994
+  },
+  {
+    "timestamp": 1766614545,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 70.3421
+  },
+  {
+    "timestamp": 1766614485,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 2.1649
+  },
+  {
+    "timestamp": 1766614425,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 72.0509
+  },
+  {
+    "timestamp": 1766614365,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 72.8644
+  },
+  {
+    "timestamp": 1766614305,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 49.8104
+  },
+  {
+    "timestamp": 1766614245,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 92.717
+  },
+  {
+    "timestamp": 1766614185,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 50.9836
+  },
+  {
+    "timestamp": 1766614125,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 49.1405
+  },
+  {
+    "timestamp": 1766614065,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 14.7862
+  },
+  {
+    "timestamp": 1766614005,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 31.8734
+  },
+  {
+    "timestamp": 1766613945,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 90.4202
+  },
+  {
+    "timestamp": 1766613885,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 88.2481
+  },
+  {
+    "timestamp": 1766613825,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 50.8863
+  },
+  {
+    "timestamp": 1766613765,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 6.2781
+  },
+  {
+    "timestamp": 1766613705,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 15.777
+  },
+  {
+    "timestamp": 1766613645,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 50.5735
+  },
+  {
+    "timestamp": 1766613585,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 99.9722
+  },
+  {
+    "timestamp": 1766613525,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 75.8407
+  },
+  {
+    "timestamp": 1766613465,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 68.9015
+  },
+  {
+    "timestamp": 1766613405,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 85.4471
+  },
+  {
+    "timestamp": 1766613345,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 2.6484
+  },
+  {
+    "timestamp": 1766613285,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 44.0524
+  },
+  {
+    "timestamp": 1766613225,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 36.4626
+  },
+  {
+    "timestamp": 1766613165,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 51.0461
+  },
+  {
+    "timestamp": 1766613105,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 55.6854
+  },
+  {
+    "timestamp": 1766613045,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 82.8477
+  },
+  {
+    "timestamp": 1766612985,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 64.7508
+  },
+  {
+    "timestamp": 1766612925,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 57.1039
+  },
+  {
+    "timestamp": 1766612865,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 8.7074
+  },
+  {
+    "timestamp": 1766612805,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 46.7845
+  },
+  {
+    "timestamp": 1766612745,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 28.1981
+  },
+  {
+    "timestamp": 1766612685,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 54.5414
+  },
+  {
+    "timestamp": 1766612625,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 91.1903
+  },
+  {
+    "timestamp": 1766612565,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 23.1777
+  },
+  {
+    "timestamp": 1766612505,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 21.2913
+  },
+  {
+    "timestamp": 1766612445,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 95.6156
+  },
+  {
+    "timestamp": 1766612385,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 49.0511
+  },
+  {
+    "timestamp": 1766612325,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 95.1689
+  },
+  {
+    "timestamp": 1766612265,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 8.1193
+  },
+  {
+    "timestamp": 1766612205,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 85.3405
+  },
+  {
+    "timestamp": 1766612145,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 68.0558
+  },
+  {
+    "timestamp": 1766612085,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 36.0546
+  },
+  {
+    "timestamp": 1766612025,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 2.9462
+  },
+  {
+    "timestamp": 1766611965,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 68.7839
+  },
+  {
+    "timestamp": 1766611905,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 51.3915
+  },
+  {
+    "timestamp": 1766611845,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 54.0911
+  },
+  {
+    "timestamp": 1766611785,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 36.1532
+  },
+  {
+    "timestamp": 1766611725,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 85.1919
+  },
+  {
+    "timestamp": 1766611665,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 28.8403
+  },
+  {
+    "timestamp": 1766611605,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 94.3797
+  },
+  {
+    "timestamp": 1766611545,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 87.8539
+  },
+  {
+    "timestamp": 1766611485,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 21.663
+  },
+  {
+    "timestamp": 1766611425,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 60.0225
+  },
+  {
+    "timestamp": 1766611365,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 42.5253
+  },
+  {
+    "timestamp": 1766611305,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 52.1429
+  },
+  {
+    "timestamp": 1766611245,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 98.5938
+  },
+  {
+    "timestamp": 1766611185,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 74.5304
+  },
+  {
+    "timestamp": 1766611125,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 55.5705
+  },
+  {
+    "timestamp": 1766611065,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 13.0346
+  },
+  {
+    "timestamp": 1766611005,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 23.6676
+  },
+  {
+    "timestamp": 1766610945,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 93.5049
+  },
+  {
+    "timestamp": 1766610885,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 74.816
+  },
+  {
+    "timestamp": 1766610825,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 44.8519
+  },
+  {
+    "timestamp": 1766610765,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 16.0462
+  },
+  {
+    "timestamp": 1766610705,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 38.7469
+  },
+  {
+    "timestamp": 1766610645,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 37.658
+  },
+  {
+    "timestamp": 1766610585,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 67.7013
+  },
+  {
+    "timestamp": 1766610525,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 66.6993
+  },
+  {
+    "timestamp": 1766610465,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 38.7715
+  },
+  {
+    "timestamp": 1766610405,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 88.7955
+  },
+  {
+    "timestamp": 1766610345,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 98.595
+  },
+  {
+    "timestamp": 1766610285,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 48.3193
+  },
+  {
+    "timestamp": 1766610225,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 27.1141
+  },
+  {
+    "timestamp": 1766610165,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 65.4615
+  },
+  {
+    "timestamp": 1766610105,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 38.7157
+  },
+  {
+    "timestamp": 1766610045,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 13.1322
+  },
+  {
+    "timestamp": 1766609985,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 31.1623
+  },
+  {
+    "timestamp": 1766609925,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 74.02
+  },
+  {
+    "timestamp": 1766609865,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 45.7429
+  },
+  {
+    "timestamp": 1766609805,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 1.5493
+  },
+  {
+    "timestamp": 1766609745,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 71.8329
+  },
+  {
+    "timestamp": 1766609685,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 9.3936
+  },
+  {
+    "timestamp": 1766609625,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 90.9054
+  },
+  {
+    "timestamp": 1766609565,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 2.5154
+  },
+  {
+    "timestamp": 1766609505,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 28.3746
+  },
+  {
+    "timestamp": 1766609445,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 29.0222
+  },
+  {
+    "timestamp": 1766609385,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 99.4305
+  },
+  {
+    "timestamp": 1766609325,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 16.0782
+  },
+  {
+    "timestamp": 1766609265,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 30.8822
+  },
+  {
+    "timestamp": 1766609205,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 9.9799
+  },
+  {
+    "timestamp": 1766609145,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 62.7507
+  },
+  {
+    "timestamp": 1766609085,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 99.8389
+  },
+  {
+    "timestamp": 1766609025,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 97.6441
+  },
+  {
+    "timestamp": 1766608965,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 1.6828
+  },
+  {
+    "timestamp": 1766608905,
+    "ticker": "NVDA",
+    "method": "analysisData",
+    "value": 30.2101
+  }
+]

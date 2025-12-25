@@ -1,0 +1,410 @@
+{
+  "timestamp": "2025-12-08T23:29:52.798003",
+  "url": "https://www.bbva.com.ar/openmarket/servicios/plazoFijo/simularIndividuo",
+  "banco": "BBVA",
+  "source_url": "https://www.bbva.com.ar/openmarket/servicios/plazoFijo/simularIndividuo",
+  "currencies": {
+    "PESOS": [
+      {
+        "monto": 1000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 1017260.27,
+        "intereses": 17260.27,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 2000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 2034520.55,
+        "intereses": 34520.55,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 3000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 3051780.82,
+        "intereses": 51780.82,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 4000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 4069041.1,
+        "intereses": 69041.1,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 5000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 5086301.37,
+        "intereses": 86301.37,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 6000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 6103561.64,
+        "intereses": 103561.64,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 7000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 7120821.92,
+        "intereses": 120821.92,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 8000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 8138082.19,
+        "intereses": 138082.19,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 9000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 9155342.47,
+        "intereses": 155342.47,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 10000000.0,
+        "plazo": "30 días",
+        "tna": 21.5,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 10176712.33,
+        "intereses": 176712.33,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 1000000.0,
+        "plazo": "60 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 1032273.97,
+        "intereses": 32273.97,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 2000000.0,
+        "plazo": "60 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 2064547.95,
+        "intereses": 64547.95,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 3000000.0,
+        "plazo": "60 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 3096821.92,
+        "intereses": 96821.92,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 4000000.0,
+        "plazo": "60 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 4129095.89,
+        "intereses": 129095.89,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 5000000.0,
+        "plazo": "60 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 5161369.86,
+        "intereses": 161369.86,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 6000000.0,
+        "plazo": "60 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 6193643.84,
+        "intereses": 193643.84,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 7000000.0,
+        "plazo": "60 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 7225917.81,
+        "intereses": 225917.81,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 8000000.0,
+        "plazo": "60 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 8258191.78,
+        "intereses": 258191.78,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 9000000.0,
+        "plazo": "60 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 9290465.75,
+        "intereses": 290465.75,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 10000000.0,
+        "plazo": "60 días",
+        "tna": 19.5,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 10331232.88,
+        "intereses": 331232.88,
+        "vencimiento": "09022026"
+      },
+      {
+        "monto": 1000000.0,
+        "plazo": "90 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 1046849.32,
+        "intereses": 46849.32,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 2000000.0,
+        "plazo": "90 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 2093698.63,
+        "intereses": 93698.63,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 3000000.0,
+        "plazo": "90 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 3140547.95,
+        "intereses": 140547.95,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 4000000.0,
+        "plazo": "90 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 4187397.26,
+        "intereses": 187397.26,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 5000000.0,
+        "plazo": "90 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 5234246.58,
+        "intereses": 234246.58,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 6000000.0,
+        "plazo": "90 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 6281095.89,
+        "intereses": 281095.89,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 7000000.0,
+        "plazo": "90 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 7327945.21,
+        "intereses": 327945.21,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 8000000.0,
+        "plazo": "90 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 8374794.52,
+        "intereses": 374794.52,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 9000000.0,
+        "plazo": "90 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 9421643.84,
+        "intereses": 421643.84,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 10000000.0,
+        "plazo": "90 días",
+        "tna": 19.5,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 10480821.92,
+        "intereses": 480821.92,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 1000000.0,
+        "plazo": "180 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 1094219.18,
+        "intereses": 94219.18,
+        "vencimiento": "08062026"
+      },
+      {
+        "monto": 2000000.0,
+        "plazo": "180 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 2188438.36,
+        "intereses": 188438.36,
+        "vencimiento": "08062026"
+      },
+      {
+        "monto": 3000000.0,
+        "plazo": "180 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 3282657.53,
+        "intereses": 282657.53,
+        "vencimiento": "08062026"
+      },
+      {
+        "monto": 4000000.0,
+        "plazo": "180 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 4376876.71,
+        "intereses": 376876.71,
+        "vencimiento": "08062026"
+      },
+      {
+        "monto": 5000000.0,
+        "plazo": "180 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 5471095.89,
+        "intereses": 471095.89,
+        "vencimiento": "08062026"
+      },
+      {
+        "monto": 6000000.0,
+        "plazo": "180 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 6565315.07,
+        "intereses": 565315.07,
+        "vencimiento": "08062026"
+      },
+      {
+        "monto": 7000000.0,
+        "plazo": "180 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 7659534.25,
+        "intereses": 659534.25,
+        "vencimiento": "08062026"
+      },
+      {
+        "monto": 8000000.0,
+        "plazo": "180 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 8753753.42,
+        "intereses": 753753.42,
+        "vencimiento": "08062026"
+      },
+      {
+        "monto": 9000000.0,
+        "plazo": "180 días",
+        "tna": 19.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 9847972.6,
+        "intereses": 847972.6,
+        "vencimiento": "08062026"
+      },
+      {
+        "monto": 10000000.0,
+        "plazo": "180 días",
+        "tna": 19.5,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 10966986.3,
+        "intereses": 966986.3,
+        "vencimiento": "08062026"
+      }
+    ]
+  }
+}

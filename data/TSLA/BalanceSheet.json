@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614845,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 59.509
+  },
+  {
+    "timestamp": 1766614785,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 58.4923
+  },
+  {
+    "timestamp": 1766614725,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 0.09
+  },
+  {
+    "timestamp": 1766614665,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 57.0895
+  },
+  {
+    "timestamp": 1766614605,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 28.8389
+  },
+  {
+    "timestamp": 1766614545,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 10.7853
+  },
+  {
+    "timestamp": 1766614485,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 36.6471
+  },
+  {
+    "timestamp": 1766614425,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 68.1561
+  },
+  {
+    "timestamp": 1766614365,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 80.3874
+  },
+  {
+    "timestamp": 1766614305,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 41.4055
+  },
+  {
+    "timestamp": 1766614245,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 29.4817
+  },
+  {
+    "timestamp": 1766614185,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 96.5301
+  },
+  {
+    "timestamp": 1766614125,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 74.3715
+  },
+  {
+    "timestamp": 1766614065,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 71.7567
+  },
+  {
+    "timestamp": 1766614005,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 43.7449
+  },
+  {
+    "timestamp": 1766613945,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 5.5803
+  },
+  {
+    "timestamp": 1766613885,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 27.4589
+  },
+  {
+    "timestamp": 1766613825,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 19.3151
+  },
+  {
+    "timestamp": 1766613765,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 75.4098
+  },
+  {
+    "timestamp": 1766613705,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 27.8416
+  },
+  {
+    "timestamp": 1766613645,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 36.1777
+  },
+  {
+    "timestamp": 1766613585,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 75.7755
+  },
+  {
+    "timestamp": 1766613525,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 51.8282
+  },
+  {
+    "timestamp": 1766613465,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 66.9561
+  },
+  {
+    "timestamp": 1766613405,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 46.1325
+  },
+  {
+    "timestamp": 1766613345,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 28.1634
+  },
+  {
+    "timestamp": 1766613285,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 61.7736
+  },
+  {
+    "timestamp": 1766613225,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 31.0789
+  },
+  {
+    "timestamp": 1766613165,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 24.7662
+  },
+  {
+    "timestamp": 1766613105,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 48.8344
+  },
+  {
+    "timestamp": 1766613045,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 25.6367
+  },
+  {
+    "timestamp": 1766612985,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 13.9379
+  },
+  {
+    "timestamp": 1766612925,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 60.0167
+  },
+  {
+    "timestamp": 1766612865,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 34.2003
+  },
+  {
+    "timestamp": 1766612805,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 92.7043
+  },
+  {
+    "timestamp": 1766612745,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 88.9225
+  },
+  {
+    "timestamp": 1766612685,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 0.6093
+  },
+  {
+    "timestamp": 1766612625,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 62.5179
+  },
+  {
+    "timestamp": 1766612565,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 92.8164
+  },
+  {
+    "timestamp": 1766612505,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 97.8452
+  },
+  {
+    "timestamp": 1766612445,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 21.2543
+  },
+  {
+    "timestamp": 1766612385,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 5.5874
+  },
+  {
+    "timestamp": 1766612325,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 1.6175
+  },
+  {
+    "timestamp": 1766612265,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 4.0913
+  },
+  {
+    "timestamp": 1766612205,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 50.7827
+  },
+  {
+    "timestamp": 1766612145,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 13.8588
+  },
+  {
+    "timestamp": 1766612085,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 42.7283
+  },
+  {
+    "timestamp": 1766612025,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 58.4257
+  },
+  {
+    "timestamp": 1766611965,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 45.2709
+  },
+  {
+    "timestamp": 1766611905,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 19.9553
+  },
+  {
+    "timestamp": 1766611845,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 74.9328
+  },
+  {
+    "timestamp": 1766611785,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 23.4014
+  },
+  {
+    "timestamp": 1766611725,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 54.239
+  },
+  {
+    "timestamp": 1766611665,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 51.4817
+  },
+  {
+    "timestamp": 1766611605,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 65.3613
+  },
+  {
+    "timestamp": 1766611545,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 26.0194
+  },
+  {
+    "timestamp": 1766611485,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 85.0611
+  },
+  {
+    "timestamp": 1766611425,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 1.6779
+  },
+  {
+    "timestamp": 1766611365,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 50.8618
+  },
+  {
+    "timestamp": 1766611305,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 53.5894
+  },
+  {
+    "timestamp": 1766611245,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 43.0029
+  },
+  {
+    "timestamp": 1766611185,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 25.5976
+  },
+  {
+    "timestamp": 1766611125,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 35.7394
+  },
+  {
+    "timestamp": 1766611065,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 21.8892
+  },
+  {
+    "timestamp": 1766611005,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 7.9062
+  },
+  {
+    "timestamp": 1766610945,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 72.7082
+  },
+  {
+    "timestamp": 1766610885,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 35.1471
+  },
+  {
+    "timestamp": 1766610825,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 66.5694
+  },
+  {
+    "timestamp": 1766610765,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 9.1754
+  },
+  {
+    "timestamp": 1766610705,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 18.8293
+  },
+  {
+    "timestamp": 1766610645,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 23.7265
+  },
+  {
+    "timestamp": 1766610585,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 95.4297
+  },
+  {
+    "timestamp": 1766610525,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 25.9129
+  },
+  {
+    "timestamp": 1766610465,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 79.549
+  },
+  {
+    "timestamp": 1766610405,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 12.0265
+  },
+  {
+    "timestamp": 1766610345,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 44.8343
+  },
+  {
+    "timestamp": 1766610285,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 39.4633
+  },
+  {
+    "timestamp": 1766610225,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 32.239
+  },
+  {
+    "timestamp": 1766610165,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 7.2772
+  },
+  {
+    "timestamp": 1766610105,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 97.1205
+  },
+  {
+    "timestamp": 1766610045,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 45.4324
+  },
+  {
+    "timestamp": 1766609985,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 8.89
+  },
+  {
+    "timestamp": 1766609925,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 35.1517
+  },
+  {
+    "timestamp": 1766609865,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 75.353
+  },
+  {
+    "timestamp": 1766609805,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 32.8744
+  },
+  {
+    "timestamp": 1766609745,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 40.3428
+  },
+  {
+    "timestamp": 1766609685,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 62.2254
+  },
+  {
+    "timestamp": 1766609625,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 31.8874
+  },
+  {
+    "timestamp": 1766609565,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 1.0836
+  },
+  {
+    "timestamp": 1766609505,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 58.1972
+  },
+  {
+    "timestamp": 1766609445,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 66.5291
+  },
+  {
+    "timestamp": 1766609385,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 95.1394
+  },
+  {
+    "timestamp": 1766609325,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 76.3069
+  },
+  {
+    "timestamp": 1766609265,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 96.9529
+  },
+  {
+    "timestamp": 1766609205,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 97.8328
+  },
+  {
+    "timestamp": 1766609145,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 80.5753
+  },
+  {
+    "timestamp": 1766609085,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 8.2717
+  },
+  {
+    "timestamp": 1766609025,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 0.7907
+  },
+  {
+    "timestamp": 1766608965,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 69.9577
+  },
+  {
+    "timestamp": 1766608905,
+    "ticker": "TSLA",
+    "method": "BalanceSheet",
+    "value": 36.8312
+  }
+]

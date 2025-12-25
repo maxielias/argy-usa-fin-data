@@ -1,0 +1,57 @@
+[
+  {
+    "plazo": "30 d\u00edas",
+    "tna": 23.3,
+    "tea": 25.96,
+    "moneda": "PESOS",
+    "monto": 1000000,
+    "cliente": "NO",
+    "importe": null,
+    "intereses": null,
+    "source_snippet": null
+  },
+  {
+    "plazo": "60 d\u00edas",
+    "tna": 25.2,
+    "tea": 28.01,
+    "moneda": "PESOS",
+    "monto": 1000000,
+    "cliente": "NO",
+    "importe": null,
+    "intereses": null,
+    "source_snippet": null
+  },
+  {
+    "plazo": "90 d\u00edas",
+    "tna": 25.7,
+    "tea": 28.3,
+    "moneda": "PESOS",
+    "monto": 1000000,
+    "cliente": "NO",
+    "importe": null,
+    "intereses": null,
+    "source_snippet": null
+  },
+  {
+    "plazo": "180 d\u00edas",
+    "tna": 28.2,
+    "tea": 30.22,
+    "moneda": "PESOS",
+    "monto": 1000000,
+    "cliente": "NO",
+    "importe": null,
+    "intereses": null,
+    "source_snippet": null
+  },
+  {
+    "plazo": "365 d\u00edas",
+    "tna": 31.2,
+    "tea": 31.2,
+    "moneda": "PESOS",
+    "monto": 1000000,
+    "cliente": "NO",
+    "importe": null,
+    "intereses": null,
+    "source_snippet": null
+  }
+]

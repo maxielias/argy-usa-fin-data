@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614844,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 45.2767
+  },
+  {
+    "timestamp": 1766614784,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 83.4573
+  },
+  {
+    "timestamp": 1766614724,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 54.4938
+  },
+  {
+    "timestamp": 1766614664,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 29.0406
+  },
+  {
+    "timestamp": 1766614604,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 61.0556
+  },
+  {
+    "timestamp": 1766614544,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 35.3472
+  },
+  {
+    "timestamp": 1766614484,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 65.821
+  },
+  {
+    "timestamp": 1766614424,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 39.519
+  },
+  {
+    "timestamp": 1766614364,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 6.9306
+  },
+  {
+    "timestamp": 1766614304,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 74.1363
+  },
+  {
+    "timestamp": 1766614244,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 14.5355
+  },
+  {
+    "timestamp": 1766614184,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 79.4574
+  },
+  {
+    "timestamp": 1766614124,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 21.638
+  },
+  {
+    "timestamp": 1766614064,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 4.2565
+  },
+  {
+    "timestamp": 1766614004,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 96.7591
+  },
+  {
+    "timestamp": 1766613944,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 2.4139
+  },
+  {
+    "timestamp": 1766613884,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 34.1306
+  },
+  {
+    "timestamp": 1766613824,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 95.675
+  },
+  {
+    "timestamp": 1766613764,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 4.9608
+  },
+  {
+    "timestamp": 1766613704,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 44.7118
+  },
+  {
+    "timestamp": 1766613644,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 44.9699
+  },
+  {
+    "timestamp": 1766613584,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 40.614
+  },
+  {
+    "timestamp": 1766613524,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 17.4798
+  },
+  {
+    "timestamp": 1766613464,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 53.3168
+  },
+  {
+    "timestamp": 1766613404,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 56.4353
+  },
+  {
+    "timestamp": 1766613344,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 32.571
+  },
+  {
+    "timestamp": 1766613284,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 99.1871
+  },
+  {
+    "timestamp": 1766613224,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 34.5007
+  },
+  {
+    "timestamp": 1766613164,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 51.2456
+  },
+  {
+    "timestamp": 1766613104,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 24.743
+  },
+  {
+    "timestamp": 1766613044,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 47.1275
+  },
+  {
+    "timestamp": 1766612984,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 57.2543
+  },
+  {
+    "timestamp": 1766612924,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 55.7485
+  },
+  {
+    "timestamp": 1766612864,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 51.5466
+  },
+  {
+    "timestamp": 1766612804,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 90.4215
+  },
+  {
+    "timestamp": 1766612744,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 9.0243
+  },
+  {
+    "timestamp": 1766612684,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 58.0455
+  },
+  {
+    "timestamp": 1766612624,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 65.8034
+  },
+  {
+    "timestamp": 1766612564,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 35.4228
+  },
+  {
+    "timestamp": 1766612504,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 61.0884
+  },
+  {
+    "timestamp": 1766612444,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 21.0423
+  },
+  {
+    "timestamp": 1766612384,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 38.8966
+  },
+  {
+    "timestamp": 1766612324,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 3.7383
+  },
+  {
+    "timestamp": 1766612264,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 58.0033
+  },
+  {
+    "timestamp": 1766612204,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 51.0874
+  },
+  {
+    "timestamp": 1766612144,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 98.961
+  },
+  {
+    "timestamp": 1766612084,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 74.1891
+  },
+  {
+    "timestamp": 1766612024,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 16.3962
+  },
+  {
+    "timestamp": 1766611964,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 55.3982
+  },
+  {
+    "timestamp": 1766611904,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 86.7349
+  },
+  {
+    "timestamp": 1766611844,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 0.2692
+  },
+  {
+    "timestamp": 1766611784,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 96.3853
+  },
+  {
+    "timestamp": 1766611724,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 82.8958
+  },
+  {
+    "timestamp": 1766611664,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 43.8818
+  },
+  {
+    "timestamp": 1766611604,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 56.7092
+  },
+  {
+    "timestamp": 1766611544,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 55.5084
+  },
+  {
+    "timestamp": 1766611484,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 57.5817
+  },
+  {
+    "timestamp": 1766611424,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 89.7542
+  },
+  {
+    "timestamp": 1766611364,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 79.3537
+  },
+  {
+    "timestamp": 1766611304,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 38.3922
+  },
+  {
+    "timestamp": 1766611244,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 55.6767
+  },
+  {
+    "timestamp": 1766611184,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 45.4196
+  },
+  {
+    "timestamp": 1766611124,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 65.0085
+  },
+  {
+    "timestamp": 1766611064,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 43.038
+  },
+  {
+    "timestamp": 1766611004,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 9.5436
+  },
+  {
+    "timestamp": 1766610944,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 28.8978
+  },
+  {
+    "timestamp": 1766610884,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 62.8564
+  },
+  {
+    "timestamp": 1766610824,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 99.6774
+  },
+  {
+    "timestamp": 1766610764,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 89.6524
+  },
+  {
+    "timestamp": 1766610704,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 48.5059
+  },
+  {
+    "timestamp": 1766610644,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 56.9248
+  },
+  {
+    "timestamp": 1766610584,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 30.6842
+  },
+  {
+    "timestamp": 1766610524,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 54.8541
+  },
+  {
+    "timestamp": 1766610464,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 69.0989
+  },
+  {
+    "timestamp": 1766610404,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 67.4506
+  },
+  {
+    "timestamp": 1766610344,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 50.051
+  },
+  {
+    "timestamp": 1766610284,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 96.442
+  },
+  {
+    "timestamp": 1766610224,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 42.4458
+  },
+  {
+    "timestamp": 1766610164,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 97.7206
+  },
+  {
+    "timestamp": 1766610104,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 19.2994
+  },
+  {
+    "timestamp": 1766610044,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 80.6079
+  },
+  {
+    "timestamp": 1766609984,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 96.7335
+  },
+  {
+    "timestamp": 1766609924,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 53.7937
+  },
+  {
+    "timestamp": 1766609864,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 69.2972
+  },
+  {
+    "timestamp": 1766609804,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 79.4402
+  },
+  {
+    "timestamp": 1766609744,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 36.8847
+  },
+  {
+    "timestamp": 1766609684,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 96.5908
+  },
+  {
+    "timestamp": 1766609624,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 42.8105
+  },
+  {
+    "timestamp": 1766609564,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 42.655
+  },
+  {
+    "timestamp": 1766609504,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 35.812
+  },
+  {
+    "timestamp": 1766609444,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 43.9361
+  },
+  {
+    "timestamp": 1766609384,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 70.68
+  },
+  {
+    "timestamp": 1766609324,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 70.4321
+  },
+  {
+    "timestamp": 1766609264,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 34.9262
+  },
+  {
+    "timestamp": 1766609204,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 92.2628
+  },
+  {
+    "timestamp": 1766609144,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 27.4894
+  },
+  {
+    "timestamp": 1766609084,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 14.9867
+  },
+  {
+    "timestamp": 1766609024,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 56.1624
+  },
+  {
+    "timestamp": 1766608964,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 78.3345
+  },
+  {
+    "timestamp": 1766608904,
+    "ticker": "MSFT",
+    "method": "analysisReport",
+    "value": 53.7477
+  }
+]

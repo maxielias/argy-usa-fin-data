@@ -1,0 +1,2724 @@
+{
+  "items": "50",
+  "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+  "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+  "feed": [
+    {
+      "title": "What Makes Amazon.com (AMZN) a Lucrative Investment?",
+      "url": "https://www.insidermonkey.com/blog/what-makes-amazon-com-amzn-a-lucrative-investment-3-1653844/",
+      "time_published": "20251202T080000",
+      "authors": [
+        "Soumya Eswaran"
+      ],
+      "summary": "Heartland Advisors' Q3 2025 investor letter highlights Amazon.com (AMZN) as a lucrative investment due to its strategic focus on high-margin businesses like AWS and advertising, alongside significant investments in AI infrastructure. Despite historical capital intensity, Amazon is now considered a capital-efficient operator, with current investments aimed at long-term profitability and increased computing power sales via AWS. The report details Amazon's financial performance, hedge fund holdings, and its strategic shift towards high-margin sectors.",
+      "banner_image": "https://imonkey-blog.imgix.net/blog/wp-content/uploads/2023/09/19152853/AMZN-insidermonkey-1695151731080-768x430.jpg?auto=format&fit=clip&expires=1796169600&width=480&height=269",
+      "source": "Insider Monkey",
+      "category_within_source": "General",
+      "source_domain": "Insider Monkey",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.827643"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.745991"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.810030"
+        },
+        {
+          "topic": "retail_wholesale",
+          "relevance_score": "0.718569"
+        }
+      ],
+      "overall_sentiment_score": 0.179764,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "AMZN",
+          "relevance_score": "0.977566",
+          "ticker_sentiment_score": "0.308292",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.632164",
+          "ticker_sentiment_score": "0.131056",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "MSFT",
+          "relevance_score": "0.634024",
+          "ticker_sentiment_score": "0.105473",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "ORCL",
+          "relevance_score": "0.634016",
+          "ticker_sentiment_score": "0.120487",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.601446",
+          "ticker_sentiment_score": "0.134406",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "US Markets brief: Alphabet gains ground on Nvidia in AI spending war",
+      "url": "https://www.morningstar.com.au/insights/markets/3SSVYJUQOVCGPNCTV5N5OIV74I/us-markets-brief-alphabet-gains-ground-nvidia-ai-spending-war",
+      "time_published": "20251202T000000",
+      "authors": [
+        "Dan Kemp"
+      ],
+      "summary": "The US market ended November with a late rise, driven by expectations of interest rate cuts in 2026, though some forecasts suggest higher economic growth and sticky inflation. Alphabet (GOOGL) saw a significant stock rise due to positive assessments of its Gemini 3 model and reports of Meta Platforms (META) using Alphabet's TPU chips instead of Nvidia's (NVDA) GPUs, indicating a potential shift in the AI spending landscape. Optimism around technology investments also boosted ex-US markets, but investors are cautioned about potential volatility moving towards year-end and the importance of diversification.",
+      "banner_image": "https://author-service-images-prod-us-east-1.publishing.aws.arc.pub/morningstar/687c42c2-15b8-4c8d-a9f6-6fadac96dd73.jpg",
+      "source": "Morningstar Australia",
+      "category_within_source": "General",
+      "source_domain": "Morningstar Australia",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.915536"
+        },
+        {
+          "topic": "economy_monetary",
+          "relevance_score": "0.816900"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.731152"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.938477"
+        }
+      ],
+      "overall_sentiment_score": 0.046512,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "META",
+          "relevance_score": "0.340902",
+          "ticker_sentiment_score": "0.030440",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "US Markets brief: Alphabet gains ground on Nvidia in AI spending war",
+      "url": "https://www.morningstar.com.au/markets/us-markets-brief-alphabet-gains-ground-nvidia-ai-spending-war",
+      "time_published": "20251202T000000",
+      "authors": [
+        "Dan Kemp"
+      ],
+      "summary": "The US market ended November with a late rise driven by expectations of a December rate cut, with investors anticipating further cuts by the end of 2026. Alphabet's stock surged, gaining ground on Nvidia in the AI spending war, following favorable assessments of its new large language model and reports of Meta Platforms using Alphabet's TPU chips. The article cautions investors about optimistic forecasts and the importance of diversification, especially as heightened expectations of rate cuts lead to market volatility.",
+      "banner_image": "https://author-service-images-prod-us-east-1.publishing.aws.arc.pub/morningstar/687c42c2-15b8-4c8d-a9f6-6fadac96dd73.jpg",
+      "source": "Morningstar Australia",
+      "category_within_source": "General",
+      "source_domain": "Morningstar Australia",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.909031"
+        },
+        {
+          "topic": "economy_monetary",
+          "relevance_score": "0.800499"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.837287"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.713386"
+        }
+      ],
+      "overall_sentiment_score": 0.141368,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "META",
+          "relevance_score": "0.889363",
+          "ticker_sentiment_score": "0.284293",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.901626",
+          "ticker_sentiment_score": "0.319618",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.930312",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.721913",
+          "ticker_sentiment_score": "0.239030",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Ensign Peak Advisors Inc Sells 1,263,382 Shares of Alphabet Inc. $GOOGL",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-ensign-peak-advisors-inc-sells-1263382-shares-of-alphabet-inc-googl-2025-12-02/",
+      "time_published": "20251202T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Ensign Peak Advisors Inc. significantly reduced its stake in Alphabet Inc. ($GOOGL) by selling over 1.2 million shares, representing a 16.3% reduction in its holdings. Despite this, Alphabet remains a substantial part of Ensign Peak Advisors' portfolio, valued at over $1.1 billion. The article also details other institutional investor activities, insider sales by CEO Sundar Pichai, recent analyst price target adjustments, and Alphabet's strong Q3 earnings performance and newly announced dividend.",
+      "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.900323"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.816074"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.709573"
+        }
+      ],
+      "overall_sentiment_score": 0.15191,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.979274",
+          "ticker_sentiment_score": "0.289793",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.725152",
+          "ticker_sentiment_score": "0.238821",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "AMZN",
+          "relevance_score": "0.626843",
+          "ticker_sentiment_score": "0.113110",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "MSFT",
+          "relevance_score": "0.620162",
+          "ticker_sentiment_score": "0.141328",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.636704",
+          "ticker_sentiment_score": "0.135853",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Top Analyst Raises Alphabet (GOOGL) Stock Price Target on Google Cloud Momentum",
+      "url": "https://www.tipranks.com/news/top-analyst-raises-alphabet-googl-stock-price-target-on-google-cloud-momentum",
+      "time_published": "20251201T225111",
+      "authors": [
+        "Sirisha Bhogaraju"
+      ],
+      "summary": "A top analyst at Guggenheim, Michael Morris, increased his price target for Alphabet (GOOGL) stock to $375 from $330, maintaining a Buy rating. The upgrade is driven by strong momentum in Google Cloud, fueled by rising enterprise AI demand and Google Gemini's progress. Morris anticipates Alphabet will exceed consensus forecasts, expecting further growth and multiple expansion due to AI-led opportunities and YouTube's improving monetization.",
+      "banner_image": "https://blog.tipranks.com/wp-content/uploads/2025/12/shutterstock_2355150291-750x406.jpg",
+      "source": "TipRanks",
+      "category_within_source": "General",
+      "source_domain": "TipRanks",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.829708"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.923687"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.742207"
+        }
+      ],
+      "overall_sentiment_score": 0.41372,
+      "overall_sentiment_label": "Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.978063",
+          "ticker_sentiment_score": "0.647762",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.604484",
+          "ticker_sentiment_score": "0.221995",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Entergy breaks ground on power facility for giant Meta data center",
+      "url": "https://lailluminator.com/briefs/entergy-builds-power-plant-for-data-center/",
+      "time_published": "20251201T224300",
+      "authors": [
+        "Wesley Muller"
+      ],
+      "summary": "Entergy Louisiana has broken ground on two natural gas-powered plants in Richland Parish, with a third planned for St. Charles Parish, to supply electricity for Meta's $27 billion data center, which will be the world's largest. The expedited project, totaling approximately 2,200 megawatts of electricity generation, aims to modernize Entergy's infrastructure and ensure reliable power for Louisiana's economic development. This massive infrastructure undertaking highlights the rapid expansion of data centers and their significant energy demands.",
+      "banner_image": "https://lailluminator.com/wp-content/uploads/2025/12/ETR2643-1536x864.jpg",
+      "source": "Louisiana Illuminator",
+      "category_within_source": "General",
+      "source_domain": "Louisiana Illuminator",
+      "topics": [
+        {
+          "topic": "energy_transportation",
+          "relevance_score": "0.945742"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.832789"
+        },
+        {
+          "topic": "real_estate",
+          "relevance_score": "0.728689"
+        }
+      ],
+      "overall_sentiment_score": 0.379908,
+      "overall_sentiment_label": "Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "ETR",
+          "relevance_score": "0.972950",
+          "ticker_sentiment_score": "0.417155",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.891621",
+          "ticker_sentiment_score": "0.310522",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Competition Is Heating Up, But Bank of America Still Thinks AMD Stock Is a Buy Here",
+      "url": "https://www.barchart.com/story/news/36394508/competition-is-heating-up-but-bank-of-america-still-thinks-amd-stock-is-a-buy-here",
+      "time_published": "20251201T213633",
+      "authors": [
+        "Anushka Mukherji"
+      ],
+      "summary": "Despite increasing competition in the AI chip market, including Google pitching its TPUs to major players like Meta Platforms, Bank of America maintains a \"Buy\" rating on Advanced Micro Devices (AMD) stock. The analyst believes the expanding AI data-center chip market, projected to reach $1.2 trillion by decade-end, provides ample opportunity for multiple companies to succeed. AMD's recent strong Q3 earnings, driven by demand for its high-performance processors and AI accelerators, and a significant agreement with OpenAI, reinforce this optimistic outlook.",
+      "banner_image": "https://media.barchart.com/contributors-admin/common-images/images/S%26P%20500%20Companies/Technology%20(names%20A%20-%20I)/Advanced%20Micro%20Devices%20Inc_%20office%20sign-by%20Poetra_RH%20via%20Shutterstock.jpg",
+      "source": "Barchart.com",
+      "category_within_source": "General",
+      "source_domain": "Barchart.com",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.980473"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.900100"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.846952"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.647131"
+        }
+      ],
+      "overall_sentiment_score": 0.193493,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "BAC",
+          "relevance_score": "0.899934",
+          "ticker_sentiment_score": "0.315346",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "AMD",
+          "relevance_score": "0.977413",
+          "ticker_sentiment_score": "0.444484",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.732353",
+          "ticker_sentiment_score": "0.107106",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.612146",
+          "ticker_sentiment_score": "0.061323",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.645196",
+          "ticker_sentiment_score": "0.093722",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Bank of America resets Broadcom stock price target",
+      "url": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-broadcom-stock-price-target",
+      "time_published": "20251201T210300",
+      "authors": [
+        "Vuk Zdinjak"
+      ],
+      "summary": "Bank of America analyst Vivek Arya updated the price target for Broadcom (AVGO) stock to $460, reiterating a buy rating, primarily due to Google's increasing leverage of its Tensor Processing Units (TPUs) for AI models. This move, including a rumored deal between Google and Meta for TPUs, led BofA to raise Broadcom's sales estimates for 2025-2027, recognizing Broadcom's key role in Google's chip design. The report also highlighted potential risks such as new competition for Broadcom's custom silicon customers and its significant net debt.",
+      "banner_image": "https://www.thestreet.com/.image/w_3840,q_auto:good,c_fill,ar_1:1/NDA6MDAwMDAwMDAyNzg4NTE2/hock-tan-chief-executive-officer-of-broadcom-inc-leaves-the-hotel-to-attend-the-china-development-forum-2024-in-beijing-china-on-sunday-march-24-2024-chinas-bid-to-woo-top-global-executives-at-an-annu.jpg",
+      "source": "TheStreet",
+      "category_within_source": "General",
+      "source_domain": "TheStreet",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.935362"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.831164"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.715582"
+        }
+      ],
+      "overall_sentiment_score": 0.294661,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "BAC",
+          "relevance_score": "0.920017",
+          "ticker_sentiment_score": "0.248841",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.975337",
+          "ticker_sentiment_score": "0.446246",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.736363",
+          "ticker_sentiment_score": "0.335085",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.610092",
+          "ticker_sentiment_score": "0.240930",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Entergy Louisiana (NYSE: ETR) begins 1,500 MW build tied to Meta, $650M savings",
+      "url": "https://www.stocktitan.net/news/ETR/entergy-louisiana-breaks-ground-on-new-state-of-the-art-generation-b7hcbawsykvm.html",
+      "time_published": "20251201T151200",
+      "authors": [],
+      "summary": "Entergy Louisiana (NYSE: ETR) has broken ground on two 1,500 MW combined-cycle natural gas plants in Richland Parish, with an expected operational date of late 2028. These facilities are tied to Meta's nearby data center, which will fund all interconnection costs, projected to save Entergy customers approximately $650 million over 15 years. The project aims to enhance grid reliability, support economic growth, and create thousands of jobs.",
+      "banner_image": "https://mma.prnewswire.com/media/1740698/Entergy_Logo.jpg",
+      "source": "Stock Titan",
+      "category_within_source": "General",
+      "source_domain": "Stock Titan",
+      "topics": [
+        {
+          "topic": "energy_transportation",
+          "relevance_score": "0.910080"
+        },
+        {
+          "topic": "real_estate",
+          "relevance_score": "0.732884"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.618918"
+        }
+      ],
+      "overall_sentiment_score": 0.401688,
+      "overall_sentiment_label": "Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "ETR",
+          "relevance_score": "0.980311",
+          "ticker_sentiment_score": "0.499494",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.856693",
+          "ticker_sentiment_score": "0.432695",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "FE",
+          "relevance_score": "0.595659",
+          "ticker_sentiment_score": "0.284764",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Broadcom's New Google Chips Could Be 40% Cheaper To Run Than Nvidia's, Analyst Says",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/reiteration/25/12/49143355/broadcoms-new-google-chips-could-be-40-cheaper-to-run-than-nvidias-analyst-says",
+      "time_published": "20251201T130300",
+      "authors": [
+        "Anusuya Lahiri"
+      ],
+      "summary": "Broadcom is gaining traction in the AI accelerator market due to Google's increased use of Tensor Processing Units (TPUs). A BofA Securities analyst projects that Broadcom's TPU business will significantly accelerate, with TPUv7 potentially offering up to 40% lower total cost of ownership for optimized AI training tasks compared to Nvidia's Blackwell Ultra. Despite potential future competition and Nvidia's ecosystem lead, Broadcom is expected to account for a substantial portion of the AI accelerator market by 2030.",
+      "banner_image": "https://cdn.benzinga.com/files/images/story/2025/07/24/article-header-background-image.png?quality=85&auto=webp&width=1300",
+      "source": "Benzinga",
+      "category_within_source": "General",
+      "source_domain": "Benzinga",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.912755"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.814056"
+        }
+      ],
+      "overall_sentiment_score": 0.323486,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.976556",
+          "ticker_sentiment_score": "0.454149",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.885397",
+          "ticker_sentiment_score": "0.334432",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.859809",
+          "ticker_sentiment_score": "0.340649",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.847444",
+          "ticker_sentiment_score": "0.103273",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.583854",
+          "ticker_sentiment_score": "0.316924",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Diluted net income available to common stockholders of Meta Platforms Inc Class A – SIX:META",
+      "url": "https://www.tradingview.com/symbols/SIX-META/financials-income-statement/diluted-net-income/",
+      "time_published": "20251201T072233",
+      "authors": [],
+      "summary": "This page from TradingView provides financial data specifically on the \"Diluted net income available to common stockholders\" for Meta Platforms Inc Class A (SIX:META). It is an excerpt from the financial statements section, indicating the period, value, and change in this key financial metric. The available content outlines the source of market and reference data, including ICE Data Services and FactSet.",
+      "banner_image": "https://s3-symbol-logo.tradingview.com/meta-platforms--big.svg",
+      "source": "TradingView",
+      "category_within_source": "General",
+      "source_domain": "TradingView",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.907974"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.631073"
+        }
+      ],
+      "overall_sentiment_score": 0.036152,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "META",
+          "relevance_score": "0.976565",
+          "ticker_sentiment_score": "0.048275",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "META.USD Stock Price and Chart — SIX:META.USD",
+      "url": "https://www.tradingview.com/symbols/SIX-META.USD/?solution=43000713861",
+      "time_published": "20251201T072233",
+      "authors": [],
+      "summary": "This page provides a comprehensive overview of Meta Platforms Inc Class A (META.USD) stock traded on the SIX Swiss Exchange, including real-time quotes, charts, key financial stats, upcoming earnings, and company information. It features a collection of trading ideas and analyst ratings, along with information on related stocks, bonds, and ETFs. The article also includes a detailed FAQ section addressing common questions about Meta's stock performance and financials.",
+      "banner_image": null,
+      "source": "TradingView",
+      "category_within_source": "General",
+      "source_domain": "TradingView",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.915488"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.916949"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.844521"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.747495"
+        }
+      ],
+      "overall_sentiment_score": 0.190114,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "META",
+          "relevance_score": "0.981056",
+          "ticker_sentiment_score": "0.409375",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.642629",
+          "ticker_sentiment_score": "0.130528",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.638352",
+          "ticker_sentiment_score": "0.132434",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.632434",
+          "ticker_sentiment_score": "0.144596",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "AAPL",
+          "relevance_score": "0.597779",
+          "ticker_sentiment_score": "0.107778",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Morgan Stanley hikes price targets for two chipmakers, sees Nvidia rising more than 40%",
+      "url": "https://www.cnbc.com/2025/12/01/morgan-stanley-hikes-price-targets-for-two-chipmakers.html",
+      "time_published": "20251201T071800",
+      "authors": [
+        "Lisa Kailai Han"
+      ],
+      "summary": "Morgan Stanley has increased price targets for Nvidia and Broadcom, citing continued momentum in artificial intelligence. The bank reiterated its overweight ratings, projecting a 41% upside for Nvidia and a 10% increase for Broadcom's stock, both driven by strong AI exposure and demand for their products. Analysts believe Nvidia will maintain dominant market share, while Broadcom benefits from its tensor processing unit and strong growth potential despite some reallocations in chip expectations.",
+      "banner_image": null,
+      "source": "CNBC",
+      "category_within_source": "General",
+      "source_domain": "CNBC",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.944786"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.804312"
+        }
+      ],
+      "overall_sentiment_score": 0.304355,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "MS",
+          "relevance_score": "0.902330",
+          "ticker_sentiment_score": "0.306158",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.989196",
+          "ticker_sentiment_score": "0.482641",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.997010",
+          "ticker_sentiment_score": "0.403461",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.624220",
+          "ticker_sentiment_score": "0.097304",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Prudential Financial Inc. Has $6.31 Million Stock Holdings in Pool Corporation $POOL",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-prudential-financial-inc-has-631-million-stock-holdings-in-pool-corporation-pool-2025-11-30/",
+      "time_published": "20251201T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Prudential Financial Inc. increased its stake in Pool Corporation by 10.3%, bringing its total holdings to $6.31 million. Pool Corporation reported slightly mixed Q3 earnings, beating EPS estimates but narrowly missing revenue projections, and institutional investors now own a significant 98.99% of the company's stock. The company maintains a \"Hold\" consensus rating from analysts with an average target price of $337.86 and offers a quarterly dividend.",
+      "banner_image": "https://www.marketbeat.com/logos/pool-co-logo-1200x675.png?v=20240424092837",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.979396"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.921771"
+        },
+        {
+          "topic": "retail_wholesale",
+          "relevance_score": "0.736752"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.631066"
+        }
+      ],
+      "overall_sentiment_score": 0.066443,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "POOL",
+          "relevance_score": "0.998369",
+          "ticker_sentiment_score": "0.091387",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "PRU",
+          "relevance_score": "0.717043",
+          "ticker_sentiment_score": "0.125287",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "UNH",
+          "relevance_score": "0.612136",
+          "ticker_sentiment_score": "0.031684",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.584440",
+          "ticker_sentiment_score": "0.038038",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.573095",
+          "ticker_sentiment_score": "0.038240",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Alphabet Inc. $GOOG Stock Holdings Decreased by Shelton Capital Management",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-alphabet-inc-goog-stock-holdings-decreased-by-shelton-capital-management-2025-12-01/",
+      "time_published": "20251201T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Shelton Capital Management decreased its stake in Alphabet Inc. (NASDAQ:GOOG) by 1.2% in the second quarter, selling 3,844 shares, though Alphabet remains its 12th largest holding. Other institutional investors made minor adjustments to their positions, while Wall Street analysts largely maintain a \"Buy\" rating with a consensus target price of $304.62. Insider transactions included significant sales by John Kent Walker and CEO Sundar Pichai.",
+      "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.917463"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.845171"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.731710"
+        }
+      ],
+      "overall_sentiment_score": 0.103271,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.918467",
+          "ticker_sentiment_score": "0.323514",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.867297",
+          "ticker_sentiment_score": "0.255196",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.619432",
+          "ticker_sentiment_score": "0.142261",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.644092",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.561448",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Alphabet Stock Climbs 31% as Retail Traders Bet on TPU Price War With NVIDIA",
+      "url": "https://247wallst.com/investing/2025/12/01/alphabet-stock-climbs-31-as-retail-traders-bet-on-tpu-price-war-with-nvidia/",
+      "time_published": "20251201T000000",
+      "authors": [
+        "Douglas A. McIntyre"
+      ],
+      "summary": "Alphabet (GOOGL) shares surged 31% over the past month, fueled by retail investor excitement over Google's TPU processors challenging NVIDIA in the AI chip market. Retail analysis suggests Google's TPUs are half the cost of NVIDIA GPUs, leading to bullish sentiment and predictions of NVIDIA margin compression. The rally is further supported by rumors of Meta and xAI evaluating Google Cloud and TPUs, along with strong adoption of Google's Gemini AI.",
+      "banner_image": "https://247wallst.com/wp-content/uploads/2024/07/shutterstock-2190569351-huge-licensed-scaled.jpg",
+      "source": "24/7 Wall St.",
+      "category_within_source": "General",
+      "source_domain": "24/7 Wall St.",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.900222"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.892574"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.617615"
+        }
+      ],
+      "overall_sentiment_score": 0.529093,
+      "overall_sentiment_label": "Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.986287",
+          "ticker_sentiment_score": "0.843978",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.908186",
+          "ticker_sentiment_score": "0.317350",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.716651",
+          "ticker_sentiment_score": "0.827823",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.604728",
+          "ticker_sentiment_score": "0.225576",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Omnicom to axe historic ad agencies and cut 4,000 jobs in IPG takeover",
+      "url": "https://www.ft.com/content/2642490e-0de8-4b8a-b9de-59b5ea43e740",
+      "time_published": "20251201T000000",
+      "authors": [
+        "Daniel Thomas"
+      ],
+      "summary": "Omnicom will cut over 4,000 jobs and consolidate several historic advertising agency brands following its $13bn takeover of Interpublic (IPG). This deal makes Omnicom the world's largest advertising agency by revenue, leading to the closure and integration of prominent agencies like DDB and FCB into Omnicom's existing networks. The restructuring aims for greater efficiency and to pool resources for tech and AI investments, despite a 17% drop in Omnicom's shares this year.",
+      "banner_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F73d3ecc6-7bc2-4ce4-9ed3-17404dd58a41.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
+      "source": "Financial Times",
+      "category_within_source": "General",
+      "source_domain": "Financial Times",
+      "topics": [
+        {
+          "topic": "mergers_and_acquisitions",
+          "relevance_score": "0.978501"
+        }
+      ],
+      "overall_sentiment_score": 0.001,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "IPG",
+          "relevance_score": "0.972446",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "OMC",
+          "relevance_score": "0.999000",
+          "ticker_sentiment_score": "0.360891",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.545207",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.555838",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Markets Brief: Alphabet Gains Ground on Nvidia in AI Spending War",
+      "url": "https://www.morningstar.com/markets/markets-brief-alphabet-gains-ground-nvidia-ai-spending-war",
+      "time_published": "20251201T000000",
+      "authors": [
+        "Dan Kemp"
+      ],
+      "summary": "Alphabet's stock surged and gained ground on Nvidia in the AI spending war after favorable assessments of its Gemini 3 model and reports of Meta Platforms using Alphabet's TPU chips instead of Nvidia's GPUs. Investors are also cautiously optimistic about interest rate cuts in 2026, despite forecasts of higher economic growth and sticky inflation, highlighting the importance of diversification. The market anticipates sharp moves toward the end of the year, cautioning investors against short-term distractions.",
+      "banner_image": "https://morningstar-morningstar-prod.web.arc-cdn.net/resizer/Z4M3dr2w3KnQ0zZmAAkrFWoDKUw=/2000x2000/author-service-images-prod-us-east-1.publishing.aws.arc.pub/morningstar/687c42c2-15b8-4c8d-a9f6-6fadac96dd73.jpg",
+      "source": "Morningstar",
+      "category_within_source": "General",
+      "source_domain": "Morningstar",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.987409"
+        },
+        {
+          "topic": "economy_monetary",
+          "relevance_score": "0.901088"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.849524"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.934871"
+        }
+      ],
+      "overall_sentiment_score": 0.243699,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.993517",
+          "ticker_sentiment_score": "0.323468",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.936115",
+          "ticker_sentiment_score": "0.105220",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.723351",
+          "ticker_sentiment_score": "0.299905",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.649490",
+          "ticker_sentiment_score": "0.332383",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Omnicom to cut over 4,000 jobs and shutter legacy ad agencies after IPG acquisition",
+      "url": "https://www.fastcompany.com/91451369/omnicom-cut-4000-jobs-legacy-ad-brands-ipg",
+      "time_published": "20251201T000000",
+      "authors": [
+        "Reuters",
+        "Jaspreet Singh",
+        "Anhata Rooprai"
+      ],
+      "summary": "Omnicom announced it will lay off over 4,000 employees and integrate several legacy advertising agency brands like DDB, MullenLowe, and FCB into its existing networks (TBWA and BBDO) following its $13 billion acquisition of Interpublic Group. The job cuts, primarily administrative roles, are part of a restructuring to achieve annual cost savings exceeding $750 million and to address the evolving advertising landscape influenced by AI and tech giants. This move positions Omnicom, along with other industry players like WPP, in a competitive environment where efficiency and adaptation are key to regaining momentum.",
+      "banner_image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_1920,q_auto/wp-cms-2/2025/12/2025-12-01T172627Z_3_LYNXMPELB0182_RTROPTP_4_INTERPUBLIC-GRP-M-A-OMNICOM-GROUP.jpg",
+      "source": "Fast Company",
+      "category_within_source": "General",
+      "source_domain": "Fast Company",
+      "topics": [
+        {
+          "topic": "mergers_and_acquisitions",
+          "relevance_score": "0.981366"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.811921"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.727223"
+        }
+      ],
+      "overall_sentiment_score": 0.001,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "IPG",
+          "relevance_score": "0.982142",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "OMC",
+          "relevance_score": "0.966753",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.622080",
+          "ticker_sentiment_score": "0.111452",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Aspen Investment Management Inc Sells 2,810 Shares of Alphabet Inc. $GOOGL",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-aspen-investment-management-inc-sells-2810-shares-of-alphabet-inc-googl-2025-12-01/",
+      "time_published": "20251201T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Aspen Investment Management Inc. reduced its stake in Alphabet Inc. (NASDAQ:GOOGL) by 21.8% in Q2, selling 2,810 shares and holding 10,051 shares valued at $1,771,000. Other institutional investors also adjusted their holdings, while company insiders, including CAO Amie Thuener O'toole and CEO Sundar Pichai, sold a significant number of shares, totaling over $58 million in the last 90 days. Analyst ratings for Alphabet remain largely positive, with a \"Moderate Buy\" consensus and an average price target of $307.84.",
+      "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.945984"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.820498"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.733031"
+        }
+      ],
+      "overall_sentiment_score": 0.086753,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.972674",
+          "ticker_sentiment_score": "0.314521",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.607071",
+          "ticker_sentiment_score": "0.344694",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.613813",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.631987",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Apple Tightens AI and App Rules Amid EU DMA Pressures",
+      "url": "https://www.webpronews.com/apple-tightens-ai-and-app-rules-amid-eu-dma-pressures/",
+      "time_published": "20251201T000000",
+      "authors": [
+        "Juan Vasquez"
+      ],
+      "summary": "Apple is tightening its AI and app rules, particularly in response to the EU's Digital Markets Act (DMA), which mandates allowing third-party app stores and sideloading. The company expresses concerns about increased malware, privacy breaches, and fragmented user experiences, enforcing stricter guidelines on AI data sharing and \"clone apps\" to maintain security and trust. This strategic maneuver reflects Apple's attempt to balance regulatory demands for openness with its long-standing commitment to a secure, controlled ecosystem.",
+      "banner_image": null,
+      "source": "WebProNews",
+      "category_within_source": "General",
+      "source_domain": "WebProNews",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.924256"
+        }
+      ],
+      "overall_sentiment_score": 0.001,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "AAPL",
+          "relevance_score": "0.959119",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.684282",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.599350",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Korea Investment CORP Sells 74,410 Shares of Raymond James Financial, Inc. $RJF",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-korea-investment-corp-sells-74410-shares-of-raymond-james-financial-inc-rjf-2025-11-30/",
+      "time_published": "20251201T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Korea Investment CORP reduced its stake in Raymond James Financial, Inc. by selling 74,410 shares, bringing its total ownership to 115,092 shares worth approximately $17.65 million. This transaction occurred as Raymond James Financial exceeded quarterly earnings and revenue estimates. Analysts generally maintain a \"Hold\" rating on RJF with an average target price of $177.20, although some have marginally increased their price objectives.",
+      "banner_image": null,
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "finance",
+          "relevance_score": "0.816651"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.933624"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.734937"
+        }
+      ],
+      "overall_sentiment_score": 0.07887,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "RJF",
+          "relevance_score": "0.977561",
+          "ticker_sentiment_score": "0.101665",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "CSX",
+          "relevance_score": "0.562659",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "NOW",
+          "relevance_score": "0.574984",
+          "ticker_sentiment_score": "0.109769",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.581612",
+          "ticker_sentiment_score": "0.113600",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.588093",
+          "ticker_sentiment_score": "0.132098",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Google Stock After Hours: Alphabet (GOOGL) Cools Off, But AI‑Powered Rally Still Dominates the Story",
+      "url": "https://ts2.tech/en/google-stock-after-hours-alphabet-googl-cools-off-but-ai%E2%80%91powered-rally-still-dominates-the-story/",
+      "time_published": "20251201T000000",
+      "authors": [
+        "Marcin Frąckiewicz"
+      ],
+      "summary": "Alphabet's (GOOGL) stock experienced a minor pullback while still holding near record highs, following a spectacular November run driven by excitement over Gemini 3 and custom AI chips (TPUs). Despite the slight dip, the AI-powered rally continues to dominate the narrative, with strong financial performance, analyst upgrades, and even Berkshire Hathaway's reported stake underscoring Alphabet's position as a major AI contender. Investors are weighing premium valuations against the company's robust growth in cloud services and AI infrastructure, along with potential risks like regulatory scrutiny and competition.",
+      "banner_image": "https://ts2.tech/wp-content/uploads/2025/11/google-stock-after-hours-alphabet-googl-cools-off-but-aie28091powered-rally-still-dominates-the-story-featured.jpg",
+      "source": "ts2.tech",
+      "category_within_source": "General",
+      "source_domain": "ts2.tech",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.923625"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.926352"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.820505"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.629130"
+        }
+      ],
+      "overall_sentiment_score": 0.444932,
+      "overall_sentiment_label": "Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.989918",
+          "ticker_sentiment_score": "0.619890",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.898378",
+          "ticker_sentiment_score": "0.592752",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.733999",
+          "ticker_sentiment_score": "0.332400",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.621290",
+          "ticker_sentiment_score": "0.273490",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Total liabilities & shareholders' equities of Meta Platforms Inc Class A – SIX:META",
+      "url": "https://www.tradingview.com/symbols/SIX-META/financials-balance-sheet/total-liabilities-shrhldrs-equity/",
+      "time_published": "20251130T223622",
+      "authors": [],
+      "summary": "This page provides financial data regarding the total liabilities and shareholders' equities for Meta Platforms Inc Class A, traded on the SIX Swiss Exchange under the ticker META. It displays the period, value, and percentage change for these financial metrics. The page is part of TradingView's financial overview for META.",
+      "banner_image": "https://s3-symbol-logo.tradingview.com/meta-platforms--big.svg",
+      "source": "TradingView",
+      "category_within_source": "General",
+      "source_domain": "TradingView",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.939505"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.815643"
+        }
+      ],
+      "overall_sentiment_score": 0.048171,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "META",
+          "relevance_score": "0.979664",
+          "ticker_sentiment_score": "0.045736",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Alphabet Inc. $GOOGL Stake Lessened by Johnson Financial Group LLC",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-alphabet-inc-googl-stake-lessened-by-johnson-financial-group-llc-2025-11-30/",
+      "time_published": "20251130T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Johnson Financial Group LLC reduced its stake in Alphabet Inc. by 75.7% in the second quarter, selling 6,251 shares and holding 2,005 shares valued at $353,000. Despite this reduction, other institutional investors increased their positions in GOOGL. The article also provides details on analyst ratings, recent stock performance, earnings, dividend announcements, and insider trading activity for Alphabet Inc.",
+      "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.915196"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.807243"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.743915"
+        }
+      ],
+      "overall_sentiment_score": 0.154968,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.970840",
+          "ticker_sentiment_score": "0.230533",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.606318",
+          "ticker_sentiment_score": "0.105910",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.641086",
+          "ticker_sentiment_score": "0.121373",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.622964",
+          "ticker_sentiment_score": "0.126679",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Alphabet Inc. $GOOGL Stock Position Lifted by Empowered Funds LLC",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-alphabet-inc-googl-stock-position-lifted-by-empowered-funds-llc-2025-11-30/",
+      "time_published": "20251130T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Empowered Funds LLC significantly increased its stake in Alphabet Inc. (NASDAQ:GOOGL) by 19.2% in Q2 2025, now holding 341,065 shares valued at $60.11 million, making it their 14th largest position. The increase comes as Alphabet reported strong Q3 earnings, beating analyst expectations with an EPS of $2.87 and revenue of $102.35 billion, leading to a \"Moderate Buy\" consensus rating among analysts and a recent dividend announcement. Despite positive earnings and analyst sentiment, company insiders, including CEO Sundar Pichai, have recently been net sellers of the stock.",
+      "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.911139"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.810748"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.749708"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.649797"
+        }
+      ],
+      "overall_sentiment_score": 0.251647,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.987187",
+          "ticker_sentiment_score": "0.480939",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.642730",
+          "ticker_sentiment_score": "0.100606",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.597375",
+          "ticker_sentiment_score": "0.112551",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Broadcom (AVGO) Stock: AI Mega‑Deals and 18% Weekly Rally Set the Stage for December 1, 2025 Open",
+      "url": "https://ts2.tech/en/broadcom-avgo-stock-ai-mega%E2%80%91deals-and-18-weekly-rally-set-the-stage-for-december-1-2025-open/",
+      "time_published": "20251130T000000",
+      "authors": [
+        "Khadija Saeed"
+      ],
+      "summary": "Broadcom (AVGO) is heading into December 2025 trading near record highs, driven by significant AI-driven enthusiasm, including custom AI accelerator deals with OpenAI and Google. The stock saw an 18% rally in the past week, fueled by bullish analyst predictions, options market activity, and institutional trading updates. With a market capitalization nearing $1.9 trillion, the market is closely watching how AVGO will perform at the December 1, 2025, open and leading up to its Q4 and full-year earnings report on December 11.",
+      "banner_image": "https://ts2.tech/wp-content/uploads/2025/11/broadcom-avgo-stock-ai-megae28091deals-and-18-weekly-rally-set-the-stage-for-december-1-2025-open-featured-1.jpg",
+      "source": "ts2.tech",
+      "category_within_source": "General",
+      "source_domain": "ts2.tech",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.919380"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.905707"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.836359"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.602996"
+        },
+        {
+          "topic": "mergers_and_acquisitions",
+          "relevance_score": "0.630674"
+        }
+      ],
+      "overall_sentiment_score": 0.292449,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.973432",
+          "ticker_sentiment_score": "0.446947",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.709808",
+          "ticker_sentiment_score": "0.324830",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.621121",
+          "ticker_sentiment_score": "0.269309",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.585386",
+          "ticker_sentiment_score": "0.202981",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Alphabet Inc (GOOG) Class C Stock Nears $4 Trillion Valuation as AI TPUs, Gemini 3 and Big-Money Buyers Dominate the Headlines",
+      "url": "https://ts2.tech/en/alphabet-inc-goog-class-c-stock-nears-4-trillion-valuation-as-ai-tpus-gemini-3-and-big-money-buyers-dominate-the-headlines/",
+      "time_published": "20251130T000000",
+      "authors": [
+        "Khadija Saeed"
+      ],
+      "summary": "Alphabet Inc.'s Class C shares (GOOG) are nearing a $4 trillion valuation, driven by significant AI-related advancements, including its Tensor Processing Units (TPUs) and the launch of Gemini 3. The stock has seen substantial gains, becoming a top performer among mega-cap tech peers in 2025, with strong institutional buying and solid Q3 earnings reinforcing its market position. Despite regulatory and valuation concerns, analysts remain optimistic about Alphabet's future, particularly its role as a core AI infrastructure provider.",
+      "banner_image": "https://ts2.tech/wp-content/uploads/2025/11/alphabet-inc-goog-class-c-stock-nears-4-trillion-valuation-as-ai-tpus-gemini-3-and-big-money-buyers-dominate-the-headlines-featured-1.jpg",
+      "source": "ts2.tech",
+      "category_within_source": "General",
+      "source_domain": "ts2.tech",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.945535"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.806292"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.741698"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.645272"
+        }
+      ],
+      "overall_sentiment_score": 0.305647,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.986436",
+          "ticker_sentiment_score": "0.450333",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.823981",
+          "ticker_sentiment_score": "0.422021",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.658340",
+          "ticker_sentiment_score": "0.281118",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.641373",
+          "ticker_sentiment_score": "0.210562",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "AAPL",
+          "relevance_score": "0.578621",
+          "ticker_sentiment_score": "0.137443",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Is VeriSign Still a Smart Bet After 22.9% Year-to-Date Surge?",
+      "url": "https://simplywall.st/stocks/us/software/nasdaq-vrsn/verisign/news/is-verisign-still-a-smart-bet-after-229-year-to-date-surge",
+      "time_published": "20251130T000000",
+      "authors": [
+        "Bailey Pemberton"
+      ],
+      "summary": "VeriSign has seen a significant stock price increase recently, with a 22.9% year-to-date surge, drawing market attention due to its dominance in .com and .net domains. While a Discounted Cash Flow (DCF) analysis suggests the stock is currently \"about right\" or slightly overvalued by 3.2% at $244.18 per share, its PE ratio of 28.8x is close to the IT industry average and below its peer average, also indicating it's fairly valued. The article introduces \"Narratives\" as a tool for investors to personalize valuation based on their own assumptions of future growth and risks.",
+      "banner_image": null,
+      "source": "Simply Wall Street",
+      "category_within_source": "General",
+      "source_domain": "Simply Wall Street",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.806060"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.917776"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.805193"
+        }
+      ],
+      "overall_sentiment_score": 0.204677,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "VRSN",
+          "relevance_score": "0.976655",
+          "ticker_sentiment_score": "0.266156",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.590416",
+          "ticker_sentiment_score": "0.107276",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "43,900 Shares in Alphabet Inc. $GOOG Acquired by BLI Banque de Luxembourg Investments",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-43900-shares-in-alphabet-inc-goog-acquired-by-bli-banque-de-luxembourg-investments-2025-11-30/",
+      "time_published": "20251130T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "BLI Banque de Luxembourg Investments recently acquired 43,900 shares of Alphabet Inc. (NASDAQ:GOOG) for approximately $7.8 million in the second quarter. This move is part of broader institutional investor activity, with several other major firms also adjusting their holdings in the information services provider. The article details Alphabet's stock performance, recent earnings, announced dividends, and analyst ratings, alongside significant insider trading activities.",
+      "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.923987"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.832402"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.745056"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.624868"
+        }
+      ],
+      "overall_sentiment_score": 0.292575,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.854691",
+          "ticker_sentiment_score": "0.433753",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.986944",
+          "ticker_sentiment_score": "0.491741",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.558864",
+          "ticker_sentiment_score": "0.111570",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.582763",
+          "ticker_sentiment_score": "0.149598",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Alphabet Inc. (Google) Class C Stock Nears $4 Trillion as AI and Buffett Fuel Record 2025 Rally",
+      "url": "https://ts2.tech/en/alphabet-inc-google-class-c-stock-nears-4-trillion-as-ai-and-buffett-fuel-record-2025-rally/",
+      "time_published": "20251130T000000",
+      "authors": [
+        "Shan Ahmed Khan"
+      ],
+      "summary": "Alphabet Inc.'s Class C shares (GOOG) are nearing a $4 trillion valuation as of November 2025, driven by strong AI developments with its Gemini 3 model and TPU chips, which are reportedly attracting major clients like Meta Platforms. The stock has seen a nearly 70% year-to-date increase, making it the best-performing \"Magnificent Seven\" member in 2025, further bolstered by significant institutional investments including a $4.9-$5 billion stake from Berkshire Hathaway. Despite strong fundamentals, including its first-ever $100+ billion quarter, the company faces risks related to high valuation, massive AI capital expenditures, and ongoing antitrust regulatory challenges.",
+      "banner_image": "https://ts2.tech/wp-content/uploads/2025/10/alphabet-inc-google-class-c-stock-nears-4-trillion-as-ai-and-buffett-fuel-record-2025-rally-featured-1.jpg",
+      "source": "ts2.tech",
+      "category_within_source": "General",
+      "source_domain": "ts2.tech",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.921498"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.941404"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.943644"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.615048"
+        }
+      ],
+      "overall_sentiment_score": 0.178392,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.979132",
+          "ticker_sentiment_score": "0.466975",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.873173",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.706486",
+          "ticker_sentiment_score": "0.329163",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "MSFT",
+          "relevance_score": "0.567847",
+          "ticker_sentiment_score": "0.203331",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "NXP Semiconductors N.V. (NASDAQ:NXPI) Receives Average Recommendation of \"Moderate Buy\" from Analysts",
+      "url": "https://www.marketbeat.com/instant-alerts/nxp-semiconductors-nv-nasdaqnxpi-receives-average-recommendation-of-moderate-buy-from-analysts-2025-11-30/",
+      "time_published": "20251130T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "NXP Semiconductors N.V. (NASDAQ:NXPI) has received a consensus \"Moderate Buy\" rating from analysts, with an average one-year target price of $252.47. Recent insider selling by executive VPs Jennifer Wuamett and Andrew Micallef has been noted, alongside the company's declaration of a quarterly dividend of $1.014. Despite missing quarterly EPS estimates by a penny with $3.11, NXP reported revenue of $3.17 billion and maintains a stable financial position.",
+      "banner_image": "https://www.marketbeat.com/logos/nxp-semiconductors-logo-1200x675.jpg",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.934798"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.847262"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.735118"
+        }
+      ],
+      "overall_sentiment_score": 0.14268,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "NXPI",
+          "relevance_score": "0.981532",
+          "ticker_sentiment_score": "0.215361",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.628509",
+          "ticker_sentiment_score": "0.141847",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.647741",
+          "ticker_sentiment_score": "0.127222",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Does the fate of the US economy now hinge on one company?",
+      "url": "https://www.vox.com/podcasts/470729/ai-economy-nvidia-bubble-data-centers-stock-market",
+      "time_published": "20251129T123000",
+      "authors": [
+        "Hady Mawajdeh and Noel King"
+      ],
+      "summary": "This article discusses the outsized influence of Nvidia on the US stock market and economy due to its central role in the AI buildout. It explores concerns that the entire economy could falter if Nvidia's rapid growth proves unsustainable, leading to potential repercussions across various industries and impacting retirement accounts. The piece questions the long-term implications of such a concentrated economic reliance on a single company and the lack of policy solutions for potential AI-driven economic shifts.",
+      "banner_image": "https://platform.vox.com/wp-content/uploads/sites/2/2025/11/gettyimages-2246744389.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+      "source": "Vox",
+      "category_within_source": "General",
+      "source_domain": "Vox",
+      "topics": [
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.919947"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.913167"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.810719"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.735214"
+        },
+        {
+          "topic": "real_estate",
+          "relevance_score": "0.606842"
+        }
+      ],
+      "overall_sentiment_score": 0.134706,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.989128",
+          "ticker_sentiment_score": "0.105018",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "MSFT",
+          "relevance_score": "0.645026",
+          "ticker_sentiment_score": "0.127211",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.604946",
+          "ticker_sentiment_score": "0.142445",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "AMZN",
+          "relevance_score": "0.608049",
+          "ticker_sentiment_score": "0.131402",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Arista Networks Stock Has Soared, but Is the AI Networking Thesis Still Valid?",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Motley%20Fool/36368387/arista-networks-stock-has-soared-but-is-the-ai-networking-thesis-still-valid/",
+      "time_published": "20251129T081400",
+      "authors": [
+        "Motley Fool",
+        "Rick Orford"
+      ],
+      "summary": "This article examines Arista Networks' impressive financial performance and its strong position in the AI networking sector, driven by its 400G/800G switches and Extensible Operating System (EOS). Despite a recent sell-off in AI stocks and high valuation, the article argues for the continued validity of Arista's AI networking thesis, albeit with a caveat about potential volatility due to increased scrutiny on AI infrastructure spending. It suggests Arista offers an attractive long-term investment opportunity for those bullish on AI.",
+      "banner_image": "https://barchart-news-media-prod.aws.barchart.com/FC/c892fc6ecb3bbe4d11855ad54228a40a/%3Furl%3Dhttps%253a%252f%252fg.foolcdn.com%252feditorial%252fimages%252f840297%252fgettyimages-1780299128-1201x786-d302731.jpg%26amp%3Bw%3D700",
+      "source": "The Globe and Mail",
+      "category_within_source": "General",
+      "source_domain": "The Globe and Mail",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.937633"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.811810"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.719756"
+        }
+      ],
+      "overall_sentiment_score": 0.104292,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "ANET",
+          "relevance_score": "0.988047",
+          "ticker_sentiment_score": "0.208722",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.846839",
+          "ticker_sentiment_score": "0.107381",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.726466",
+          "ticker_sentiment_score": "0.032422",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.749902",
+          "ticker_sentiment_score": "0.047557",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "AMD",
+          "relevance_score": "0.633328",
+          "ticker_sentiment_score": "0.131043",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "The hottest new AI company is…Google?",
+      "url": "https://www.cnn.com/2025/11/29/tech/ai-chips-google-gemini-3-tpu-nvidia",
+      "time_published": "20251129T070100",
+      "authors": [
+        "Lisa Eadicicco"
+      ],
+      "summary": "Google's new Gemini 3 model and proprietary Tensor chips are shaking up the AI industry, leading to significant buzz and a nearly 8% increase in Google's (GOOGL) stock while competitors like Nvidia (NVDA) and OpenAI (OPENAI) acknowledge its advancements. The article details how Google's AI capabilities, particularly with Gemini 3, are being recognized as a leading force, despite the entrenched dominance of Nvidia's GPUs in the broader AI chip market. Although Google's ASICs are more specialized, their growing adoption, coupled with the impressive performance of Gemini 3, suggests a shift in the AI landscape and increased competition for market leaders.",
+      "banner_image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2215580727-20251128180836519.jpg?c=original&q=w_860,c_fill",
+      "source": "CNN",
+      "category_within_source": "General",
+      "source_domain": "CNN",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.905374"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.602232"
+        }
+      ],
+      "overall_sentiment_score": 0.317246,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.982475",
+          "ticker_sentiment_score": "0.121797",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.875691",
+          "ticker_sentiment_score": "0.434818",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.891433",
+          "ticker_sentiment_score": "0.440612",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "CRM",
+          "relevance_score": "0.612017",
+          "ticker_sentiment_score": "0.347033",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.607843",
+          "ticker_sentiment_score": "0.281486",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Arista Networks Stock Has Soared, but Is the AI Networking Thesis Still Valid?",
+      "url": "https://finviz.com/news/241261/arista-networks-stock-has-soared-but-is-the-ai-networking-thesis-still-valid",
+      "time_published": "20251129T041400",
+      "authors": [
+        "Rick Orford"
+      ],
+      "summary": "Arista Networks has seen significant stock appreciation due to its strong position in AI networking, with Q3 revenue up 28% and Q4 guidance pointing to 19% growth. While its technology is crucial for AI infrastructure, the stock's high valuation and potential pullbacks in AI spending present risks. The author suggests it's a good long-term investment for those comfortable with volatility.",
+      "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F840297%2Fgettyimages-1780299128-1201x786-d302731.jpg&w=700",
+      "source": "Finviz",
+      "category_within_source": "General",
+      "source_domain": "Finviz",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.939002"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.826219"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.724289"
+        }
+      ],
+      "overall_sentiment_score": 0.040382,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "ANET",
+          "relevance_score": "0.979217",
+          "ticker_sentiment_score": "0.300378",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.730395",
+          "ticker_sentiment_score": "0.120602",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.636738",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.645975",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA Corporation $NVDA is Saxony Capital Management LLC's 4th Largest Position",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-nvidia-corporation-nvda-is-saxony-capital-management-llcs-4th-largest-position-2025-11-29/",
+      "time_published": "20251129T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Saxony Capital Management LLC increased its stake in NVIDIA (NVDA) by 5.9%, making it their 4th largest position. NVIDIA reported strong quarterly earnings, beating expectations with impressive revenue growth and net margin. Analysts largely maintain a \"Buy\" rating for NVDA, which also recently declared a small quarterly dividend.",
+      "banner_image": "https://www.marketbeat.com/logos/nvidia-co-logo-1200x675.jpg?v=20221020142916",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.917888"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.815864"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.726664"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.642483"
+        }
+      ],
+      "overall_sentiment_score": 0.320288,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.969688",
+          "ticker_sentiment_score": "0.461782",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.622015",
+          "ticker_sentiment_score": "0.115707",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Broadcom (AVGO) Stock Today: AI Megadeals, Goldman’s $435 Price Target and Institutional Buying – November 29, 2025",
+      "url": "https://ts2.tech/en/broadcom-avgo-stock-today-ai-megadeals-goldmans-435-price-target-and-institutional-buying-november-29-2025/",
+      "time_published": "20251129T000000",
+      "authors": [
+        "Khadija Saeed"
+      ],
+      "summary": "Broadcom (AVGO) is trading near an all-time high, driven by AI chip megadeals, a fresh Goldman Sachs price target of $435, and significant institutional buying, even as insiders sell shares. The company's role as a key hardware enabler for AI, particularly through custom chips for hyperscalers like Google and OpenAI, is highlighted by several financial outlets. Upcoming Q4 FY25 earnings on December 11, 2025, are anticipated to provide further clarity on its AI revenue guidance and growth trajectory.",
+      "banner_image": "https://ts2.tech/wp-content/uploads/2025/11/broadcom-avgo-stock-today-ai-megadeals-goldmans-435-price-target-and-institutional-buying-november-29-2025-featured-1.jpg",
+      "source": "ts2.tech",
+      "category_within_source": "General",
+      "source_domain": "ts2.tech",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.988635"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.975854"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.986801"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.646276"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.617147"
+        }
+      ],
+      "overall_sentiment_score": 0.28138,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.983707",
+          "ticker_sentiment_score": "0.419816",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.639406",
+          "ticker_sentiment_score": "0.118217",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.620869",
+          "ticker_sentiment_score": "0.315592",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.620992",
+          "ticker_sentiment_score": "0.304227",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.603763",
+          "ticker_sentiment_score": "0.302376",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": " Form 424B2 CITIGROUP INC",
+      "url": "https://www.streetinsider.com/SEC+Filings/Form+424B2+CITIGROUP+INC/25675569.html",
+      "time_published": "20251128T173600",
+      "authors": [
+        "NULL"
+      ],
+      "summary": " This SEC filing details a Form 424B2 for Citigroup Inc.'s Market Linked Securities—Auto-Callable with Contingent Coupon with Memory Feature and Contingent Downside Principal at Risk Securities, linked to the performance of Amazon.com, Inc., Meta Platforms, Inc., and NVIDIA Corporation. The securities offer a contingent coupon of 18.25% per annum and are subject to automatic redemption, with principal at risk if specific conditions tied to the lowest performing underlying are not met. The document outlines the terms, risk factors, hypothetical payout profiles, and tax considerations for investors in these complex financial instruments.",
+      "banner_image": " NULL",
+      "source": "StreetInsider",
+      "category_within_source": "General",
+      "source_domain": "StreetInsider",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.903898"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.808891"
+        }
+      ],
+      "overall_sentiment_score": 0.063275,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "C",
+          "relevance_score": "0.981781",
+          "ticker_sentiment_score": "0.100684",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "AMZN",
+          "relevance_score": "0.709722",
+          "ticker_sentiment_score": "0.035753",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.605439",
+          "ticker_sentiment_score": "0.035463",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.626662",
+          "ticker_sentiment_score": "0.034328",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "The market looks pretty good at least for the next 4-5 months, says Morgan Stanley's Jim Lacamp",
+      "url": "https://www.cnbc.com/video/2025/11/28/the-market-looks-pretty-good-at-least-for-the-next-4-5-months-says-morgan-stanleys-jim-lacamp.html",
+      "time_published": "20251128T163200",
+      "authors": [],
+      "summary": "Jim Lacamp, senior vice president at Morgan Stanley Wealth Management, shares his outlook on the market, predicting a positive trend for the next four to five months. He also discusses interest rate outlook, inflation concerns, and broader market trends.",
+      "banner_image": "https://image.cnbcfm.com/api/v1/image/108233545-17643469721764346970-42733673764-1080pnbcnews.jpg?v=1764346972&w=750&h=422&vtcrop=y",
+      "source": "CNBC",
+      "category_within_source": "General",
+      "source_domain": "CNBC",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.931632"
+        },
+        {
+          "topic": "economy_monetary",
+          "relevance_score": "0.808045"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.720498"
+        }
+      ],
+      "overall_sentiment_score": 0.260545,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "MS",
+          "relevance_score": "0.987895",
+          "ticker_sentiment_score": "0.211865",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.632345",
+          "ticker_sentiment_score": "0.349121",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia plays down competition fears over Google's AI chips",
+      "url": "https://www.bbc.com/news/articles/c7vme6rrqz5o",
+      "time_published": "20251128T145116",
+      "authors": [
+        "Laura Cress"
+      ],
+      "summary": "Nvidia, the leading AI chip manufacturer, claims it is \"a generation ahead\" of competitors despite concerns about Google's growing AI chip capabilities. This comes after a report that Meta plans to acquire AI chips from Google, causing a dip in Nvidia's stock. Nvidia asserts its platform's superior performance and versatility for AI models, while Google maintains support for both its own and Nvidia's chips.",
+      "banner_image": "https://ichef.bbci.co.uk/news/480/cpsprodpb/d7f4/live/fd848bf0-cabc-11f0-8830-713b9084fff8.jpg.webp",
+      "source": "BBC",
+      "category_within_source": "General",
+      "source_domain": "BBC",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.910200"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.815364"
+        }
+      ],
+      "overall_sentiment_score": 0.08423,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.974037",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.811258",
+          "ticker_sentiment_score": "0.218114",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.841444",
+          "ticker_sentiment_score": "0.203929",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.707259",
+          "ticker_sentiment_score": "0.147854",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "AMZN",
+          "relevance_score": "0.626772",
+          "ticker_sentiment_score": "0.114541",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "AMD Stock Suffers Worst Month Since 2022 as Meta--Google Chip Talks Shake AI Market",
+      "url": "https://finance.yahoo.com/news/amd-stock-suffers-worst-month-114138625.html",
+      "time_published": "20251128T114138",
+      "authors": [
+        "Nauman Khan"
+      ],
+      "summary": "Advanced Micro Devices (AMD) experienced its worst month since late 2022, with shares sliding approximately 17% in November despite strong third-quarter revenue growth and optimistic projections for its AI-focused data-center chips. The decline was fueled by reports of Meta exploring Google's TPU processors for its data centers, which raised concerns about potential diversions of future orders from AMD and Nvidia. Rising component costs and general market worries about stretched tech valuations further contributed to AMD's pullback.",
+      "banner_image": "https://s.yimg.com/ny/api/res/1.2/gu5y9XhG1CYXJ6NBiNp.DA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEzMjtoPTQ4O2NmPXdlYnA-/https://s.yimg.com/os/creatr-uploaded-images/2020-11/656a72d0-2a99-11eb-abff-c3a42df53bdf",
+      "source": "Yahoo Finance",
+      "category_within_source": "General",
+      "source_domain": "Yahoo Finance",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.971685"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.912693"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.826604"
+        }
+      ],
+      "overall_sentiment_score": 0.001,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "AMD",
+          "relevance_score": "0.984548",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.821288",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.701909",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.639741",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.616085",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Blackstone Continues To Expand Its Data Center Footprint On The Heels Of A $3.5 Billion Refinancing Deal",
+      "url": "https://www.benzinga.com/news/topics/25/11/49117493/blackstone-continues-to-expand-its-data-center-footprint-on-the-heels-of-a-3-5-billion-refinancing-deal",
+      "time_published": "20251128T111600",
+      "authors": [
+        "Marc Guberti"
+      ],
+      "summary": "Blackstone recently refinanced 10 QTS data centers for $3.5 billion, enabling further expansion in the data center sector due to increasing demand driven by AI. The firm's data center portfolio has grown significantly since acquiring QTS in 2021, and lower interest rates are making debt financing more attractive for new investments. This strategic move positions Blackstone to capitalize on the high capital requirements and surging demand for data center capacity from hyperscalers like Meta Platforms and Amazon.",
+      "banner_image": "https://www.benzinga.com/files/images/story/2025/11/28/Blackstone.jpeg?quality=85&auto=webp&width=850",
+      "source": "Benzinga",
+      "category_within_source": "General",
+      "source_domain": "Benzinga",
+      "topics": [
+        {
+          "topic": "real_estate",
+          "relevance_score": "0.936461"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.824972"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.740110"
+        },
+        {
+          "topic": "economy_monetary",
+          "relevance_score": "0.638894"
+        },
+        {
+          "topic": "mergers_and_acquisitions",
+          "relevance_score": "0.625439"
+        }
+      ],
+      "overall_sentiment_score": 0.250408,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "BK",
+          "relevance_score": "0.334743",
+          "ticker_sentiment_score": "0.042998",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "BX",
+          "relevance_score": "0.946868",
+          "ticker_sentiment_score": "0.384269",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.705106",
+          "ticker_sentiment_score": "0.316504",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        },
+        {
+          "ticker": "AMZN",
+          "relevance_score": "0.710953",
+          "ticker_sentiment_score": "0.343473",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    },
+    {
+      "title": "Apple Confirms Ads, Maps Meet DMA Thresholds—EU To Decide On Gatekeeper Label",
+      "url": "https://www.benzinga.com/markets/tech/25/11/49110278/apple-confirms-ads-maps-meet-dma-thresholds-eu-to-decide-on-gatekeeper-label",
+      "time_published": "20251128T045200",
+      "authors": [
+        "Ananya Gairola"
+      ],
+      "summary": "Apple has informed the European Commission that its Apple Ads and Apple Maps services meet the Digital Markets Act (DMA) thresholds, triggering a 45-day review period for potential gatekeeper designation. This development follows recent antitrust cases and significant fines against Apple and Meta Platforms for DMA violations. The gatekeeper label would impose strict pro-competition obligations on these services, intensifying the regulatory pressure on U.S. tech giants in Europe.",
+      "banner_image": "https://www.benzinga.com/files/images/story/2025/11/28/Apple--Inc-China.jpeg?quality=85&auto=webp&width=850",
+      "source": "Benzinga",
+      "category_within_source": "General",
+      "source_domain": "Benzinga",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.923898"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.706386"
+        },
+        {
+          "topic": "economy_macro",
+          "relevance_score": "0.608862"
+        }
+      ],
+      "overall_sentiment_score": 0.001,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "AAPL",
+          "relevance_score": "0.994666",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.743244",
+          "ticker_sentiment_score": "0.041196",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "EU to assess gatekeeper status after Apple confirms its services meet Digital Markets Act requirements",
+      "url": "https://seekingalpha.com/news/4526491-eu-to-assess-gatekeeper-status-after-apple-confirms-its-services-meet-digital-markets-act-requirements",
+      "time_published": "20251128T044200",
+      "authors": [
+        "Arundhati Sarkar"
+      ],
+      "summary": "Apple has informed the European Commission that its Apple ad and Apple Maps services meet the thresholds established by the Digital Markets Act (DMA). The European Commission will now have 45 working days to determine whether to designate Apple as a \"gatekeeper\" under the DMA regulations. This decision will impact Apple's operations within the EU, potentially subjecting it to stricter rules regarding its digital services.",
+      "banner_image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1705316992/image_1705316992.jpg?io=getty-c-w630",
+      "source": "Seeking Alpha",
+      "category_within_source": "General",
+      "source_domain": "Seeking Alpha",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.935075"
+        }
+      ],
+      "overall_sentiment_score": 0.001,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "AAPL",
+          "relevance_score": "0.965359",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.662112",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "MSFT",
+          "relevance_score": "0.610150",
+          "ticker_sentiment_score": "0.065658",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.592249",
+          "ticker_sentiment_score": "0.047151",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "NINE MASTS CAPITAL Ltd Takes $30.32 Million Position in Alphabet Inc. $GOOG",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-nine-masts-capital-ltd-takes-3032-million-position-in-alphabet-inc-goog-2025-11-28/",
+      "time_published": "20251128T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "NINE MASTS CAPITAL Ltd has acquired a new position of 170,936 shares in Alphabet Inc. (NASDAQ:GOOG), valued at approximately $30.32 million, making it the firm's third-largest holding. Alphabet recently reported strong Q3 earnings, beating analyst estimates with $2.87 EPS and $102.35 billion in revenue. The company also announced a quarterly dividend and analysts maintain a consensus \"Buy\" rating with an average target price of $304.62.",
+      "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.928253"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.821100"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.746253"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.606618"
+        }
+      ],
+      "overall_sentiment_score": 0.134677,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.317325",
+          "ticker_sentiment_score": "0.045132",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.970307",
+          "ticker_sentiment_score": "0.516068",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.562843",
+          "ticker_sentiment_score": "0.119765",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.552526",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.547874",
+          "ticker_sentiment_score": "0.050172",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Citizens Financial Group Inc. RI Boosts Holdings in Alphabet Inc. $GOOGL",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-citizens-financial-group-inc-ri-boosts-holdings-in-alphabet-inc-googl-2025-11-28/",
+      "time_published": "20251128T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Citizens Financial Group Inc. RI significantly increased its stake in Alphabet Inc. (NASDAQ:GOOGL) by 21.7% during the second quarter of 2025, now holding 632,145 shares valued at $111.4 million. This move aligns with broader institutional interest and positive analyst ratings, with several brokerages raising their price targets and maintaining \"buy\" or \"strong-buy\" recommendations for Alphabet. Despite recent insider stock sales, the company reported strong earnings, beating consensus estimates, and announced a quarterly dividend.",
+      "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.914347"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.849371"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.702386"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.611841"
+        }
+      ],
+      "overall_sentiment_score": 0.042528,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "CFG",
+          "relevance_score": "0.848427",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.982195",
+          "ticker_sentiment_score": "0.408510",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "AVGO",
+          "relevance_score": "0.625309",
+          "ticker_sentiment_score": "0.140061",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.640603",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.613092",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Groupama Asset Managment Has $20.24 Million Stock Position in Alphabet Inc. $GOOG",
+      "url": "https://www.marketbeat.com/instant-alerts/filing-groupama-asset-managment-has-2024-million-stock-position-in-alphabet-inc-goog-2025-11-28/",
+      "time_published": "20251128T000000",
+      "authors": [
+        "MarketBeat"
+      ],
+      "summary": "Groupama Asset Management significantly increased its stake in Alphabet Inc. ($GOOG) by 19% in Q2, boosting its holdings to 113,605 shares valued at $20.24 million. Analysts maintain a \"Buy\" consensus with an average price target of $304.62, while corporate insiders have recently sold shares totaling $58.87 million. The company announced a quarterly dividend of $0.21 per share, payable on December 15th.",
+      "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+      "source": "MarketBeat",
+      "category_within_source": "General",
+      "source_domain": "MarketBeat",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.902892"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.812768"
+        },
+        {
+          "topic": "finance",
+          "relevance_score": "0.705344"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.614522"
+        }
+      ],
+      "overall_sentiment_score": 0.25515,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.970190",
+          "ticker_sentiment_score": "0.407820",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.906271",
+          "ticker_sentiment_score": "0.429192",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.625644",
+          "ticker_sentiment_score": "0.107572",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.625698",
+          "ticker_sentiment_score": "0.117098",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "WBD",
+          "relevance_score": "0.603885",
+          "ticker_sentiment_score": "0.147109",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia: No, we're actually not just like Enron",
+      "url": "https://www.chron.com/culture/article/nvidia-enron-memo-houston-21212761.php",
+      "time_published": "20251128T000000",
+      "authors": [
+        "Gwen Howerton"
+      ],
+      "summary": "Nvidia publicly refuted comparisons to Enron after a viral Substack post alleged potential accounting fraud and structural similarities. The chipmaker sent a memo to Wall Street analysts asserting its business is sound and transparent, unlike Enron's fraudulent practices, and also addressed claims by investor Michael Burry about an AI bubble. The article highlights the sensitivity of the Enron comparison, especially with Nvidia's stock performance and ongoing fears of an AI bubble.",
+      "banner_image": "https://cdn-channels-pixel.ex.co/events/0012000001fxZm9AAE?integrationType=DEFAULT&template=design%2Farticle%2Fplatypus_two_column.tpl",
+      "source": "Chron",
+      "category_within_source": "General",
+      "source_domain": "Chron",
+      "topics": [
+        {
+          "topic": "technology",
+          "relevance_score": "0.987251"
+        },
+        {
+          "topic": "earnings",
+          "relevance_score": "0.946719"
+        }
+      ],
+      "overall_sentiment_score": 0.001,
+      "overall_sentiment_label": "Neutral",
+      "ticker_sentiment": [
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.973784",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.631354",
+          "ticker_sentiment_score": "0.001000",
+          "ticker_sentiment_label": "Neutral"
+        }
+      ]
+    },
+    {
+      "title": "Will Alphabet Outshine NVIDIA in the MAG-7? ETFs to Watch",
+      "url": "https://www.tradingview.com/news/zacks:80e84e687094b:0-will-alphabet-outshine-nvidia-in-the-mag-7-etfs-to-watch/",
+      "time_published": "20251127T160651",
+      "authors": [
+        "Zacks"
+      ],
+      "summary": "Alphabet's shares have significantly outperformed NVIDIA's recently, driven by strong earnings and new ventures into AI chips that could challenge NVIDIA's dominance. Billionaire investor Warren Buffett's Berkshire Hathaway has also disclosed a new large position in Alphabet. The article suggests that growing interest in Google's Tensor Processing Units (TPUs) as an alternative to NVIDIA's GPUs, along with Alphabet's cheaper valuation, makes it an attractive investment, highlighting relevant ETFs.",
+      "banner_image": null,
+      "source": "TradingView",
+      "category_within_source": "General",
+      "source_domain": "TradingView",
+      "topics": [
+        {
+          "topic": "earnings",
+          "relevance_score": "0.827589"
+        },
+        {
+          "topic": "financial_markets",
+          "relevance_score": "0.834964"
+        },
+        {
+          "topic": "technology",
+          "relevance_score": "0.927786"
+        }
+      ],
+      "overall_sentiment_score": 0.343147,
+      "overall_sentiment_label": "Somewhat-Bullish",
+      "ticker_sentiment": [
+        {
+          "ticker": "GOOG",
+          "relevance_score": "0.971475",
+          "ticker_sentiment_score": "0.484077",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "GOOGL",
+          "relevance_score": "0.800907",
+          "ticker_sentiment_score": "0.442061",
+          "ticker_sentiment_label": "Bullish"
+        },
+        {
+          "ticker": "NVDA",
+          "relevance_score": "0.901477",
+          "ticker_sentiment_score": "0.135012",
+          "ticker_sentiment_label": "Neutral"
+        },
+        {
+          "ticker": "META",
+          "relevance_score": "0.601521",
+          "ticker_sentiment_score": "0.349178",
+          "ticker_sentiment_label": "Somewhat-Bullish"
+        }
+      ]
+    }
+  ]
+}

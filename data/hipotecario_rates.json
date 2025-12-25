@@ -1,0 +1,117 @@
+{
+  "timestamp": "2025-12-11T08:27:15.660451",
+  "banco": "HIPOTECARIO",
+  "source_url": "https://www.hipotecario.com.ar/media/tasas_plazo_fijo.pdf?v=f2cb9c1d-121d-4b46-a764-80d5db4e4aff",
+  "rates": [
+    {
+      "plazo": "30-44 días",
+      "plazo_min": 30,
+      "plazo_max": 44,
+      "plazo_promedio": 37,
+      "tna": 43.5,
+      "tea": 53.33,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "45-59 días",
+      "plazo_min": 45,
+      "plazo_max": 59,
+      "plazo_promedio": 52,
+      "tna": 39.5,
+      "tea": 47.06,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "60-89 días",
+      "plazo_min": 60,
+      "plazo_max": 89,
+      "plazo_promedio": 74,
+      "tna": 39.5,
+      "tea": 46.62,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "90-119 días",
+      "plazo_min": 90,
+      "plazo_max": 119,
+      "plazo_promedio": 104,
+      "tna": 39.5,
+      "tea": 45.78,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "120-149 días",
+      "plazo_min": 120,
+      "plazo_max": 149,
+      "plazo_promedio": 134,
+      "tna": 39.5,
+      "tea": 44.97,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "150-179 días",
+      "plazo_min": 150,
+      "plazo_max": 179,
+      "plazo_promedio": 164,
+      "tna": 39.5,
+      "tea": 44.2,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "180-269 días",
+      "plazo_min": 180,
+      "plazo_max": 269,
+      "plazo_promedio": 224,
+      "tna": 39.5,
+      "tea": 43.46,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "270-365 días",
+      "plazo_min": 270,
+      "plazo_max": 365,
+      "plazo_promedio": 317,
+      "tna": 39.5,
+      "tea": 41.42,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "366-539 días",
+      "plazo_min": 366,
+      "plazo_max": 539,
+      "plazo_promedio": 452,
+      "tna": 39.5,
+      "tea": 39.48,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "540-729 días",
+      "plazo_min": 540,
+      "plazo_max": 729,
+      "plazo_promedio": 634,
+      "tna": 39.5,
+      "tea": 36.49,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    }
+  ]
+}

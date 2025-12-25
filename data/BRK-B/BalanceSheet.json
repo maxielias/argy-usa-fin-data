@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614846,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 51.7284
+  },
+  {
+    "timestamp": 1766614786,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 15.6238
+  },
+  {
+    "timestamp": 1766614726,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 55.7494
+  },
+  {
+    "timestamp": 1766614666,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 49.4209
+  },
+  {
+    "timestamp": 1766614606,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 97.5912
+  },
+  {
+    "timestamp": 1766614546,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 30.1527
+  },
+  {
+    "timestamp": 1766614486,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 68.0891
+  },
+  {
+    "timestamp": 1766614426,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 58.0025
+  },
+  {
+    "timestamp": 1766614366,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 69.6137
+  },
+  {
+    "timestamp": 1766614306,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 23.5337
+  },
+  {
+    "timestamp": 1766614246,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 70.2404
+  },
+  {
+    "timestamp": 1766614186,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 37.5121
+  },
+  {
+    "timestamp": 1766614126,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 57.5193
+  },
+  {
+    "timestamp": 1766614066,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 38.2854
+  },
+  {
+    "timestamp": 1766614006,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 61.7674
+  },
+  {
+    "timestamp": 1766613946,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 17.7114
+  },
+  {
+    "timestamp": 1766613886,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 52.5271
+  },
+  {
+    "timestamp": 1766613826,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 8.26
+  },
+  {
+    "timestamp": 1766613766,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 85.5778
+  },
+  {
+    "timestamp": 1766613706,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 46.5507
+  },
+  {
+    "timestamp": 1766613646,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 33.0077
+  },
+  {
+    "timestamp": 1766613586,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 5.8634
+  },
+  {
+    "timestamp": 1766613526,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 53.1113
+  },
+  {
+    "timestamp": 1766613466,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 0.3672
+  },
+  {
+    "timestamp": 1766613406,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 5.8572
+  },
+  {
+    "timestamp": 1766613346,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 48.3807
+  },
+  {
+    "timestamp": 1766613286,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 40.0649
+  },
+  {
+    "timestamp": 1766613226,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 3.1494
+  },
+  {
+    "timestamp": 1766613166,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 48.7536
+  },
+  {
+    "timestamp": 1766613106,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 35.3754
+  },
+  {
+    "timestamp": 1766613046,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 97.4241
+  },
+  {
+    "timestamp": 1766612986,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 49.7499
+  },
+  {
+    "timestamp": 1766612926,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 46.3884
+  },
+  {
+    "timestamp": 1766612866,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 79.9569
+  },
+  {
+    "timestamp": 1766612806,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 97.7309
+  },
+  {
+    "timestamp": 1766612746,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 64.2598
+  },
+  {
+    "timestamp": 1766612686,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 77.5547
+  },
+  {
+    "timestamp": 1766612626,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 16.7267
+  },
+  {
+    "timestamp": 1766612566,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 98.7343
+  },
+  {
+    "timestamp": 1766612506,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 81.4064
+  },
+  {
+    "timestamp": 1766612446,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 20.6205
+  },
+  {
+    "timestamp": 1766612386,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 50.242
+  },
+  {
+    "timestamp": 1766612326,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 88.7875
+  },
+  {
+    "timestamp": 1766612266,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 38.8017
+  },
+  {
+    "timestamp": 1766612206,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 77.3045
+  },
+  {
+    "timestamp": 1766612146,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 41.9513
+  },
+  {
+    "timestamp": 1766612086,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 63.1515
+  },
+  {
+    "timestamp": 1766612026,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 9.3975
+  },
+  {
+    "timestamp": 1766611966,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 6.0538
+  },
+  {
+    "timestamp": 1766611906,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 83.082
+  },
+  {
+    "timestamp": 1766611846,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 50.8566
+  },
+  {
+    "timestamp": 1766611786,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 3.6737
+  },
+  {
+    "timestamp": 1766611726,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 67.0325
+  },
+  {
+    "timestamp": 1766611666,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 7.1481
+  },
+  {
+    "timestamp": 1766611606,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 88.3964
+  },
+  {
+    "timestamp": 1766611546,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 28.3974
+  },
+  {
+    "timestamp": 1766611486,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 64.7887
+  },
+  {
+    "timestamp": 1766611426,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 76.7572
+  },
+  {
+    "timestamp": 1766611366,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 96.0651
+  },
+  {
+    "timestamp": 1766611306,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 60.0305
+  },
+  {
+    "timestamp": 1766611246,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 61.1497
+  },
+  {
+    "timestamp": 1766611186,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 83.2615
+  },
+  {
+    "timestamp": 1766611126,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 5.2507
+  },
+  {
+    "timestamp": 1766611066,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 12.3001
+  },
+  {
+    "timestamp": 1766611006,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 49.5367
+  },
+  {
+    "timestamp": 1766610946,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 14.2796
+  },
+  {
+    "timestamp": 1766610886,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 27.7764
+  },
+  {
+    "timestamp": 1766610826,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 35.9615
+  },
+  {
+    "timestamp": 1766610766,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 83.2609
+  },
+  {
+    "timestamp": 1766610706,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 73.3832
+  },
+  {
+    "timestamp": 1766610646,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 7.2502
+  },
+  {
+    "timestamp": 1766610586,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 31.5477
+  },
+  {
+    "timestamp": 1766610526,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 68.1924
+  },
+  {
+    "timestamp": 1766610466,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 18.742
+  },
+  {
+    "timestamp": 1766610406,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 75.5839
+  },
+  {
+    "timestamp": 1766610346,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 74.629
+  },
+  {
+    "timestamp": 1766610286,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 6.3514
+  },
+  {
+    "timestamp": 1766610226,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 27.6625
+  },
+  {
+    "timestamp": 1766610166,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 81.1541
+  },
+  {
+    "timestamp": 1766610106,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 37.3273
+  },
+  {
+    "timestamp": 1766610046,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 4.1406
+  },
+  {
+    "timestamp": 1766609986,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 28.1122
+  },
+  {
+    "timestamp": 1766609926,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 70.6686
+  },
+  {
+    "timestamp": 1766609866,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 47.6519
+  },
+  {
+    "timestamp": 1766609806,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 7.0915
+  },
+  {
+    "timestamp": 1766609746,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 49.726
+  },
+  {
+    "timestamp": 1766609686,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 15.0675
+  },
+  {
+    "timestamp": 1766609626,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 26.9915
+  },
+  {
+    "timestamp": 1766609566,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 16.7747
+  },
+  {
+    "timestamp": 1766609506,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 6.6105
+  },
+  {
+    "timestamp": 1766609446,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 82.8027
+  },
+  {
+    "timestamp": 1766609386,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 19.9767
+  },
+  {
+    "timestamp": 1766609326,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 99.2859
+  },
+  {
+    "timestamp": 1766609266,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 99.3247
+  },
+  {
+    "timestamp": 1766609206,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 35.8562
+  },
+  {
+    "timestamp": 1766609146,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 87.4812
+  },
+  {
+    "timestamp": 1766609086,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 50.1146
+  },
+  {
+    "timestamp": 1766609026,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 37.9539
+  },
+  {
+    "timestamp": 1766608966,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 82.2581
+  },
+  {
+    "timestamp": 1766608906,
+    "ticker": "BRK-B",
+    "method": "BalanceSheet",
+    "value": 95.0661
+  }
+]

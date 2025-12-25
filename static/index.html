@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Visualización - Stock Analysis</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Visualización de Tickers</h1>
+    <div class="controls">
+      <label for="ticker">Ticker:</label>
+      <select id="ticker"></select>
+      <label for="method">Método:</label>
+      <select id="method">
+        <option value="analysisData">analysisData</option>
+        <option value="analysisReport">analysisReport</option>
+        <option value="BalanceSheet">BalanceSheet</option>
+      </select>
+      <button id="refresh">Cargar</button>
+    </div>
+    <canvas id="chart" height="200"></canvas>
+    <pre id="raw" style="max-height:300px;overflow:auto;background:#f7f7f7;padding:8px;margin-top:12px;"></pre>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/static/vis.js"></script>
+</body>
+</html>

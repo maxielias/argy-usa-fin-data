@@ -1,0 +1,118 @@
+{
+  "timestamp": "2025-12-11T18:48:53.225407",
+  "banco": "PAMPA",
+  "source_url": "https://www.bancodelapampa.com.ar/",
+  "vigencia": "10.12.2025",
+  "rates": [
+    {
+      "plazo": "30 días",
+      "plazo_min": 30,
+      "plazo_max": 30,
+      "plazo_promedio": 30,
+      "tna": 2.5,
+      "tea": 2.53,
+      "moneda": "DOLARES",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    },
+    {
+      "plazo": "90 días",
+      "plazo_min": 90,
+      "plazo_max": 90,
+      "plazo_promedio": 90,
+      "tna": 2.5,
+      "tea": 2.52,
+      "moneda": "DOLARES",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    },
+    {
+      "plazo": "180 días",
+      "plazo_min": 180,
+      "plazo_max": 180,
+      "plazo_promedio": 180,
+      "tna": 3.0,
+      "tea": 3.02,
+      "moneda": "DOLARES",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    },
+    {
+      "plazo": "365 días",
+      "plazo_min": 365,
+      "plazo_max": 365,
+      "plazo_promedio": 365,
+      "tna": 4.0,
+      "tea": 4.0,
+      "moneda": "DOLARES",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    },
+    {
+      "plazo": "30 días",
+      "plazo_min": 30,
+      "plazo_max": 30,
+      "plazo_promedio": 30,
+      "tna": 23.0,
+      "tea": 25.59,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    },
+    {
+      "plazo": "45 días",
+      "plazo_min": 45,
+      "plazo_max": 45,
+      "plazo_promedio": 45,
+      "tna": 22.0,
+      "tea": 24.24,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    },
+    {
+      "plazo": "60 días",
+      "plazo_min": 60,
+      "plazo_max": 60,
+      "plazo_promedio": 60,
+      "tna": 22.0,
+      "tea": 24.12,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    },
+    {
+      "plazo": "90 días",
+      "plazo_min": 90,
+      "plazo_max": 90,
+      "plazo_promedio": 90,
+      "tna": 21.0,
+      "tea": 22.72,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    },
+    {
+      "plazo": "120 días",
+      "plazo_min": 120,
+      "plazo_max": 120,
+      "plazo_promedio": 120,
+      "tna": 21.0,
+      "tea": 22.52,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    },
+    {
+      "plazo": "150 días",
+      "plazo_min": 150,
+      "plazo_max": 150,
+      "plazo_promedio": 150,
+      "tna": 21.0,
+      "tea": 22.31,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "10.12.2025"
+    }
+  ]
+}

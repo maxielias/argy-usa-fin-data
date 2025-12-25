@@ -1,0 +1,73 @@
+{
+  "timestamp": "2025-12-11T18:48:41.228740",
+  "banco": "CREDITOREGIONAL",
+  "source_url": "https://www.creditoregional.com.ar/CRInstitucional/comisiones-gastos-tasas#content5-ks",
+  "rates": [
+    {
+      "plazo": "30 días",
+      "plazo_min": 30,
+      "plazo_max": 30,
+      "plazo_promedio": 30,
+      "tna": 27.5,
+      "tea": 31.25,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "30 días WEB",
+      "plazo_min": 30,
+      "plazo_max": 30,
+      "plazo_promedio": 30,
+      "tna": 27.5,
+      "tea": 31.25,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo WEB",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "45 días",
+      "plazo_min": 45,
+      "plazo_max": 45,
+      "plazo_promedio": 45,
+      "tna": 25.5,
+      "tea": 28.54,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "60 días",
+      "plazo_min": 60,
+      "plazo_max": 60,
+      "plazo_promedio": 60,
+      "tna": 23.5,
+      "tea": 25.93,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "90 días",
+      "plazo_min": 90,
+      "plazo_max": 90,
+      "plazo_promedio": 90,
+      "tna": 21.5,
+      "tea": 23.31,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "120 días",
+      "plazo_min": 120,
+      "plazo_max": 120,
+      "plazo_promedio": 120,
+      "tna": 19.5,
+      "tea": 20.8,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    }
+  ]
+}

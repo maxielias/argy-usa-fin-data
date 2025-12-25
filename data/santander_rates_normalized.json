@@ -1,0 +1,100 @@
+{
+  "timestamp": "2025-12-09T11:54:02.696244",
+  "url": "https://www.santander.com.ar/personas/inversiones/super-plazo-fijo",
+  "banco": "Santander",
+  "source_url": "https://www.santander.com.ar/personas/inversiones/super-plazo-fijo",
+  "currencies": {
+    "PESOS": [
+      {
+        "monto": null,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": 23.15,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "60 días",
+        "tna": 21.5,
+        "tea": 23.53,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "90 días",
+        "tna": 21.5,
+        "tea": 23.31,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "120 días",
+        "tna": 21.0,
+        "tea": 22.52,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "150 días",
+        "tna": 21.0,
+        "tea": 22.31,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "180 días",
+        "tna": 24.0,
+        "tea": 25.46,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "240 días",
+        "tna": 21.0,
+        "tea": 21.74,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "300 días",
+        "tna": 21.0,
+        "tea": 21.38,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "365 días",
+        "tna": 24.0,
+        "tea": 24.0,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      }
+    ]
+  }
+}

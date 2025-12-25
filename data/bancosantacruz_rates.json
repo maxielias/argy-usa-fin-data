@@ -1,0 +1,162 @@
+{
+  "timestamp": "2025-12-11T18:48:51.723000",
+  "banco": "BANCOSANTACRUZ",
+  "source_url": "https://www.bancosantacruz.com/comisiones-y-tasas",
+  "pdf_url": "https://assets.ctfassets.net/h7wmg0jhythh/2XwTsMaeW4Fa5B0eES4cQP/4ef4d773a5e128dc89a3be30accbdbac/BSCTasasWebPasivas.pdf",
+  "rates": [
+    {
+      "plazo": "30-44 días",
+      "plazo_min": 30,
+      "plazo_max": 44,
+      "plazo_promedio": 37,
+      "tna": 24.0,
+      "tea": 26.8282,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "45-59 días",
+      "plazo_min": 45,
+      "plazo_max": 59,
+      "plazo_promedio": 52,
+      "tna": 24.0,
+      "tea": 26.683,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "60-89 días",
+      "plazo_min": 60,
+      "plazo_max": 89,
+      "plazo_promedio": 74,
+      "tna": 23.5,
+      "tea": 25.9323,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "90-119 días",
+      "plazo_min": 90,
+      "plazo_max": 119,
+      "plazo_promedio": 104,
+      "tna": 23.0,
+      "tea": 25.0714,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "120-149 días",
+      "plazo_min": 120,
+      "plazo_max": 149,
+      "plazo_promedio": 134,
+      "tna": 22.5,
+      "tea": 24.2427,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "150-179 días",
+      "plazo_min": 150,
+      "plazo_max": 179,
+      "plazo_promedio": 164,
+      "tna": 22.0,
+      "tea": 23.4439,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "180-365 días",
+      "plazo_min": 180,
+      "plazo_max": 365,
+      "plazo_promedio": 272,
+      "tna": 22.0,
+      "tea": 23.2278,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "30-44 días",
+      "plazo_min": 30,
+      "plazo_max": 44,
+      "plazo_promedio": 37,
+      "tna": 24.0,
+      "tea": 26.8282,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo ATM/Home",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "45-59 días",
+      "plazo_min": 45,
+      "plazo_max": 59,
+      "plazo_promedio": 52,
+      "tna": 24.0,
+      "tea": 26.683,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo ATM/Home",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "60-89 días",
+      "plazo_min": 60,
+      "plazo_max": 89,
+      "plazo_promedio": 74,
+      "tna": 23.5,
+      "tea": 25.9323,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo ATM/Home",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "90-119 días",
+      "plazo_min": 90,
+      "plazo_max": 119,
+      "plazo_promedio": 104,
+      "tna": 23.0,
+      "tea": 25.0714,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo ATM/Home",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "120-149 días",
+      "plazo_min": 120,
+      "plazo_max": 149,
+      "plazo_promedio": 134,
+      "tna": 22.5,
+      "tea": 24.2427,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo ATM/Home",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "150-179 días",
+      "plazo_min": 150,
+      "plazo_max": 179,
+      "plazo_promedio": 164,
+      "tna": 22.0,
+      "tea": 23.4439,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo ATM/Home",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "180-365 días",
+      "plazo_min": 180,
+      "plazo_max": 365,
+      "plazo_promedio": 272,
+      "tna": 22.0,
+      "tea": 23.2278,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo ATM/Home",
+      "vigencia": "11/12/2025"
+    }
+  ]
+}

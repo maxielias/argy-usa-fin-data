@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables file
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Pytest
+.pytest_cache/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+.bak_files/
+*.bak
+
+# Data directories (raw downloads, processed outputs)
+data/raw/
+data/processed/csv/
+data/processed/json/
+data/summary/
+
+# Large files
+*.pdf
+*.png
+*.jpg
+*.xlsx
+
+# Benchmark/debug outputs
+benchmarks/
+static/debug/
+
+# Temporary/experiment files
+*.tmp
+*_backup.*
+experiments/
+
+# Cached/restored outputs
+*.pkl
+*.pickle

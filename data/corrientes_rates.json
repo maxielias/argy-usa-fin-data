@@ -1,0 +1,18 @@
+{
+  "timestamp": "2025-12-11T18:43:29.418740",
+  "banco": "CORRIENTES",
+  "source_url": "https://www.bancodecorrientes.com.ar/personas/inversiones/simulador-plazo-fijo",
+  "rates": [
+    {
+      "plazo": "30 días",
+      "plazo_min": 30,
+      "plazo_max": 30,
+      "plazo_promedio": 30,
+      "tna": 25.0,
+      "tea": 28.078,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    }
+  ]
+}

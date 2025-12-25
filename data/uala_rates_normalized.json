@@ -1,0 +1,70 @@
+{
+  "timestamp": "2025-12-09T13:43:42.692617",
+  "url": "https://www.uala.com.ar/inversiones/plazo-fijo",
+  "banco": "UALA",
+  "source_url": "https://www.uala.com.ar/inversiones/plazo-fijo",
+  "currencies": {
+    "PESOS": [
+      {
+        "monto": null,
+        "plazo": "30 días",
+        "tna": 27.0,
+        "tea": 30.61,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "60 días",
+        "tna": 30.0,
+        "tea": 34.02,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "90 días",
+        "tna": 32.0,
+        "tea": 36.07,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "180 días",
+        "tna": 35.0,
+        "tea": 38.11,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "270 días",
+        "tna": 36.0,
+        "tea": 37.6,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "365 días",
+        "tna": 37.0,
+        "tea": 37.0,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      }
+    ]
+  }
+}

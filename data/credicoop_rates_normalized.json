@@ -1,0 +1,30 @@
+{
+  "timestamp": "2025-12-09T19:41:31.785734",
+  "url": "https://www.bancocredicoop.coop/personas/asalariados/ahorro-e-inversion/simulador-de-plazos-fijos",
+  "banco": "CREDICOOP",
+  "source_url": "https://www.bancocredicoop.coop/personas/asalariados/ahorro-e-inversion/simulador-de-plazos-fijos",
+  "currencies": {
+    "PESOS": [
+      {
+        "monto": null,
+        "plazo": "30 días",
+        "tna": 28.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "60 días",
+        "tna": 5.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      }
+    ]
+  }
+}

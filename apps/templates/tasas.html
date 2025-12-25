@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tasas comparativas</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+</head>
+<body class="bg-light">
+  <div class="container py-4">
+    <h1 class="mb-3">Comparativa de Tasas</h1>
+    <form class="row g-3 mb-3" method="get" action="/tasas">
+      <div class="col-auto">
+        <label for="plazos" class="form-label">Plazos (coma sep.)</label>
+        <input id="plazos" name="plazos" class="form-control" value="{{ plazos|join(',') }}" />
+      </div>
+      <div class="col-auto align-self-end">
+        <button class="btn btn-primary">Actualizar</button>
+      </div>
+    </form>
+
+    <div class="table-responsive">
+      <table class="table table-sm table-striped">
+        <thead>
+          <tr>
+            <th>Banco</th>
+            {% for p in plazos %}<th>{{ p }} días (TNA)</th>{% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for b in comparison %}
+          <tr>
+            <td>{{ b.bank }}</td>
+            {% for p in plazos %}
+              <td>
+                {% if b.plazos.get(p) %}
+                  {{ b.plazos[p].tna }}%
+                {% else %}
+                  -
+                {% endif %}
+              </td>
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <p class="text-muted">Bancos mostrados: {{ total_bancos }}</p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

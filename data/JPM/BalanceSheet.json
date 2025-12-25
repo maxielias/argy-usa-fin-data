@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614846,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 81.2464
+  },
+  {
+    "timestamp": 1766614786,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 9.2415
+  },
+  {
+    "timestamp": 1766614726,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 59.1694
+  },
+  {
+    "timestamp": 1766614666,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 23.3388
+  },
+  {
+    "timestamp": 1766614606,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 15.7103
+  },
+  {
+    "timestamp": 1766614546,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 63.3303
+  },
+  {
+    "timestamp": 1766614486,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 83.1125
+  },
+  {
+    "timestamp": 1766614426,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 46.603
+  },
+  {
+    "timestamp": 1766614366,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 27.5852
+  },
+  {
+    "timestamp": 1766614306,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 78.0402
+  },
+  {
+    "timestamp": 1766614246,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 50.0018
+  },
+  {
+    "timestamp": 1766614186,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 5.8161
+  },
+  {
+    "timestamp": 1766614126,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 40.1559
+  },
+  {
+    "timestamp": 1766614066,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 46.9451
+  },
+  {
+    "timestamp": 1766614006,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 66.6576
+  },
+  {
+    "timestamp": 1766613946,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 39.9279
+  },
+  {
+    "timestamp": 1766613886,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 47.6527
+  },
+  {
+    "timestamp": 1766613826,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 84.192
+  },
+  {
+    "timestamp": 1766613766,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 51.9383
+  },
+  {
+    "timestamp": 1766613706,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 8.6958
+  },
+  {
+    "timestamp": 1766613646,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 75.5975
+  },
+  {
+    "timestamp": 1766613586,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 84.1902
+  },
+  {
+    "timestamp": 1766613526,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 73.0797
+  },
+  {
+    "timestamp": 1766613466,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 41.9958
+  },
+  {
+    "timestamp": 1766613406,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 70.0623
+  },
+  {
+    "timestamp": 1766613346,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 99.8019
+  },
+  {
+    "timestamp": 1766613286,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 74.779
+  },
+  {
+    "timestamp": 1766613226,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 10.9675
+  },
+  {
+    "timestamp": 1766613166,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 99.0992
+  },
+  {
+    "timestamp": 1766613106,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 47.6045
+  },
+  {
+    "timestamp": 1766613046,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 40.6267
+  },
+  {
+    "timestamp": 1766612986,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 64.3502
+  },
+  {
+    "timestamp": 1766612926,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 56.0177
+  },
+  {
+    "timestamp": 1766612866,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 25.6398
+  },
+  {
+    "timestamp": 1766612806,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 91.6751
+  },
+  {
+    "timestamp": 1766612746,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 7.7206
+  },
+  {
+    "timestamp": 1766612686,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 7.305
+  },
+  {
+    "timestamp": 1766612626,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 85.4208
+  },
+  {
+    "timestamp": 1766612566,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 9.0638
+  },
+  {
+    "timestamp": 1766612506,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 22.7057
+  },
+  {
+    "timestamp": 1766612446,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 81.5873
+  },
+  {
+    "timestamp": 1766612386,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 73.6461
+  },
+  {
+    "timestamp": 1766612326,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 87.3376
+  },
+  {
+    "timestamp": 1766612266,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 31.0739
+  },
+  {
+    "timestamp": 1766612206,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 50.0496
+  },
+  {
+    "timestamp": 1766612146,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 1.2605
+  },
+  {
+    "timestamp": 1766612086,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 35.4354
+  },
+  {
+    "timestamp": 1766612026,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 86.0895
+  },
+  {
+    "timestamp": 1766611966,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 98.3804
+  },
+  {
+    "timestamp": 1766611906,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 70.2327
+  },
+  {
+    "timestamp": 1766611846,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 71.5953
+  },
+  {
+    "timestamp": 1766611786,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 93.7127
+  },
+  {
+    "timestamp": 1766611726,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 41.7725
+  },
+  {
+    "timestamp": 1766611666,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 88.7806
+  },
+  {
+    "timestamp": 1766611606,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 84.6441
+  },
+  {
+    "timestamp": 1766611546,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 83.1378
+  },
+  {
+    "timestamp": 1766611486,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 73.6498
+  },
+  {
+    "timestamp": 1766611426,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 37.8051
+  },
+  {
+    "timestamp": 1766611366,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 78.0728
+  },
+  {
+    "timestamp": 1766611306,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 71.2094
+  },
+  {
+    "timestamp": 1766611246,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 73.7789
+  },
+  {
+    "timestamp": 1766611186,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 72.4132
+  },
+  {
+    "timestamp": 1766611126,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 94.6152
+  },
+  {
+    "timestamp": 1766611066,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 32.7124
+  },
+  {
+    "timestamp": 1766611006,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 59.315
+  },
+  {
+    "timestamp": 1766610946,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 94.8905
+  },
+  {
+    "timestamp": 1766610886,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 77.3865
+  },
+  {
+    "timestamp": 1766610826,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 46.053
+  },
+  {
+    "timestamp": 1766610766,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 17.1191
+  },
+  {
+    "timestamp": 1766610706,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 39.4811
+  },
+  {
+    "timestamp": 1766610646,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 60.2133
+  },
+  {
+    "timestamp": 1766610586,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 32.6843
+  },
+  {
+    "timestamp": 1766610526,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 95.9148
+  },
+  {
+    "timestamp": 1766610466,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 69.429
+  },
+  {
+    "timestamp": 1766610406,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 32.0593
+  },
+  {
+    "timestamp": 1766610346,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 39.6529
+  },
+  {
+    "timestamp": 1766610286,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 18.389
+  },
+  {
+    "timestamp": 1766610226,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 84.7177
+  },
+  {
+    "timestamp": 1766610166,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 95.6153
+  },
+  {
+    "timestamp": 1766610106,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 84.6682
+  },
+  {
+    "timestamp": 1766610046,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 74.8194
+  },
+  {
+    "timestamp": 1766609986,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 66.7604
+  },
+  {
+    "timestamp": 1766609926,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 67.8328
+  },
+  {
+    "timestamp": 1766609866,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 80.244
+  },
+  {
+    "timestamp": 1766609806,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 13.1503
+  },
+  {
+    "timestamp": 1766609746,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 82.6473
+  },
+  {
+    "timestamp": 1766609686,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 88.0524
+  },
+  {
+    "timestamp": 1766609626,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 28.4477
+  },
+  {
+    "timestamp": 1766609566,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 41.7888
+  },
+  {
+    "timestamp": 1766609506,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 15.0946
+  },
+  {
+    "timestamp": 1766609446,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 61.9269
+  },
+  {
+    "timestamp": 1766609386,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 93.5381
+  },
+  {
+    "timestamp": 1766609326,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 78.1707
+  },
+  {
+    "timestamp": 1766609266,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 2.8331
+  },
+  {
+    "timestamp": 1766609206,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 26.4645
+  },
+  {
+    "timestamp": 1766609146,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 46.771
+  },
+  {
+    "timestamp": 1766609086,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 56.1135
+  },
+  {
+    "timestamp": 1766609026,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 83.1165
+  },
+  {
+    "timestamp": 1766608966,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 14.7643
+  },
+  {
+    "timestamp": 1766608906,
+    "ticker": "JPM",
+    "method": "BalanceSheet",
+    "value": 33.5202
+  }
+]

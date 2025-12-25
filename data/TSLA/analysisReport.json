@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614845,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 70.6465
+  },
+  {
+    "timestamp": 1766614785,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 90.177
+  },
+  {
+    "timestamp": 1766614725,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 20.363
+  },
+  {
+    "timestamp": 1766614665,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 24.7392
+  },
+  {
+    "timestamp": 1766614605,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 69.4617
+  },
+  {
+    "timestamp": 1766614545,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 81.9362
+  },
+  {
+    "timestamp": 1766614485,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 52.2581
+  },
+  {
+    "timestamp": 1766614425,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 88.1942
+  },
+  {
+    "timestamp": 1766614365,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 92.4885
+  },
+  {
+    "timestamp": 1766614305,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 92.4346
+  },
+  {
+    "timestamp": 1766614245,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 69.3571
+  },
+  {
+    "timestamp": 1766614185,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 74.9314
+  },
+  {
+    "timestamp": 1766614125,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 3.8946
+  },
+  {
+    "timestamp": 1766614065,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 30.7615
+  },
+  {
+    "timestamp": 1766614005,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 47.7772
+  },
+  {
+    "timestamp": 1766613945,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 10.9863
+  },
+  {
+    "timestamp": 1766613885,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 48.9824
+  },
+  {
+    "timestamp": 1766613825,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 9.6562
+  },
+  {
+    "timestamp": 1766613765,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 11.5553
+  },
+  {
+    "timestamp": 1766613705,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 67.0362
+  },
+  {
+    "timestamp": 1766613645,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 1.6068
+  },
+  {
+    "timestamp": 1766613585,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 82.5701
+  },
+  {
+    "timestamp": 1766613525,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 32.8848
+  },
+  {
+    "timestamp": 1766613465,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 81.1348
+  },
+  {
+    "timestamp": 1766613405,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 72.2008
+  },
+  {
+    "timestamp": 1766613345,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 95.9617
+  },
+  {
+    "timestamp": 1766613285,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 7.1352
+  },
+  {
+    "timestamp": 1766613225,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 54.3376
+  },
+  {
+    "timestamp": 1766613165,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 67.1023
+  },
+  {
+    "timestamp": 1766613105,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 61.3268
+  },
+  {
+    "timestamp": 1766613045,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 77.7364
+  },
+  {
+    "timestamp": 1766612985,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 98.734
+  },
+  {
+    "timestamp": 1766612925,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 14.173
+  },
+  {
+    "timestamp": 1766612865,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 47.2074
+  },
+  {
+    "timestamp": 1766612805,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 30.0154
+  },
+  {
+    "timestamp": 1766612745,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 54.3116
+  },
+  {
+    "timestamp": 1766612685,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 22.9948
+  },
+  {
+    "timestamp": 1766612625,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 55.7258
+  },
+  {
+    "timestamp": 1766612565,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 43.7991
+  },
+  {
+    "timestamp": 1766612505,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 94.0611
+  },
+  {
+    "timestamp": 1766612445,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 6.4174
+  },
+  {
+    "timestamp": 1766612385,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 53.3698
+  },
+  {
+    "timestamp": 1766612325,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 23.2808
+  },
+  {
+    "timestamp": 1766612265,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 99.922
+  },
+  {
+    "timestamp": 1766612205,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 29.3393
+  },
+  {
+    "timestamp": 1766612145,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 57.7946
+  },
+  {
+    "timestamp": 1766612085,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 46.6767
+  },
+  {
+    "timestamp": 1766612025,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 37.5609
+  },
+  {
+    "timestamp": 1766611965,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 46.8593
+  },
+  {
+    "timestamp": 1766611905,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 62.3679
+  },
+  {
+    "timestamp": 1766611845,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 52.1448
+  },
+  {
+    "timestamp": 1766611785,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 61.076
+  },
+  {
+    "timestamp": 1766611725,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 86.6067
+  },
+  {
+    "timestamp": 1766611665,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 7.8402
+  },
+  {
+    "timestamp": 1766611605,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 41.3056
+  },
+  {
+    "timestamp": 1766611545,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 47.3733
+  },
+  {
+    "timestamp": 1766611485,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 58.7358
+  },
+  {
+    "timestamp": 1766611425,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 96.2618
+  },
+  {
+    "timestamp": 1766611365,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 51.9453
+  },
+  {
+    "timestamp": 1766611305,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 45.7028
+  },
+  {
+    "timestamp": 1766611245,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 7.5301
+  },
+  {
+    "timestamp": 1766611185,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 81.7052
+  },
+  {
+    "timestamp": 1766611125,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 9.8869
+  },
+  {
+    "timestamp": 1766611065,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 62.2798
+  },
+  {
+    "timestamp": 1766611005,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 80.5629
+  },
+  {
+    "timestamp": 1766610945,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 97.7966
+  },
+  {
+    "timestamp": 1766610885,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 93.1939
+  },
+  {
+    "timestamp": 1766610825,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 50.078
+  },
+  {
+    "timestamp": 1766610765,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 24.639
+  },
+  {
+    "timestamp": 1766610705,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 81.6832
+  },
+  {
+    "timestamp": 1766610645,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 92.4489
+  },
+  {
+    "timestamp": 1766610585,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 47.7904
+  },
+  {
+    "timestamp": 1766610525,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 66.418
+  },
+  {
+    "timestamp": 1766610465,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 57.8835
+  },
+  {
+    "timestamp": 1766610405,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 2.5756
+  },
+  {
+    "timestamp": 1766610345,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 23.9877
+  },
+  {
+    "timestamp": 1766610285,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 95.2003
+  },
+  {
+    "timestamp": 1766610225,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 53.4384
+  },
+  {
+    "timestamp": 1766610165,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 86.9721
+  },
+  {
+    "timestamp": 1766610105,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 96.4449
+  },
+  {
+    "timestamp": 1766610045,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 17.9638
+  },
+  {
+    "timestamp": 1766609985,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 38.1821
+  },
+  {
+    "timestamp": 1766609925,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 81.2201
+  },
+  {
+    "timestamp": 1766609865,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 55.8899
+  },
+  {
+    "timestamp": 1766609805,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 31.723
+  },
+  {
+    "timestamp": 1766609745,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 41.8854
+  },
+  {
+    "timestamp": 1766609685,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 96.5711
+  },
+  {
+    "timestamp": 1766609625,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 57.5669
+  },
+  {
+    "timestamp": 1766609565,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 19.388
+  },
+  {
+    "timestamp": 1766609505,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 62.9033
+  },
+  {
+    "timestamp": 1766609445,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 48.3152
+  },
+  {
+    "timestamp": 1766609385,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 91.3221
+  },
+  {
+    "timestamp": 1766609325,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 85.428
+  },
+  {
+    "timestamp": 1766609265,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 5.7574
+  },
+  {
+    "timestamp": 1766609205,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 97.4301
+  },
+  {
+    "timestamp": 1766609145,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 71.2549
+  },
+  {
+    "timestamp": 1766609085,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 12.7076
+  },
+  {
+    "timestamp": 1766609025,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 18.7433
+  },
+  {
+    "timestamp": 1766608965,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 96.8427
+  },
+  {
+    "timestamp": 1766608905,
+    "ticker": "TSLA",
+    "method": "analysisReport",
+    "value": 37.6933
+  }
+]

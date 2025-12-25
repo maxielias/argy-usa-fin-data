@@ -1,0 +1,21 @@
+{
+    "alphavantage_overview": "https://www.alphavantage.co/query?function=OVERVIEW&symbol={ticker_name}&apikey={av_api_key}",
+    "alphavantage_balance_sheet": "https://www.alphavantage.co/query?function=BALANCE_SHEET&symbol={ticker_name}&apikey={av_api_key}",
+    "alphavantage_income_statement": "https://www.alphavantage.co/query?function=INCOME_STATEMENT&symbol={ticker_name}&apikey={av_api_key}",
+    "alphavantage_cash_flow": "https://www.alphavantage.co/query?function=CASH_FLOW&symbol={ticker_name}&apikey={av_api_key}",
+    "alphavantage_earnings": "https://www.alphavantage.co/query?function=EARNINGS&symbol={ticker_name}&apikey={av_api_key}",
+    "alphavantage_earnings_estimates": "https://www.alphavantage.co/query?function=EARNINGS_ESTIMATES&symbol={ticker_name}&apikey={av_api_key}",
+    "alphavantage_earnings_calendar": "https://www.alphavantage.co/query?function=EARNINGS_CALENDAR&symbol={ticker_name}&horizon=12month&apikey={av_api_key}",
+    "alphavantage_dividends": "https://www.alphavantage.co/query?function=DIVIDENDS&symbol={ticker_name}&apikey={av_api_key}",
+    "alphavantage_time_series_daily": "https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol={ticker_name}&outputsize=compact&apikey={av_api_key}",
+    "alphavantage_news_sentiment": "https://www.alphavantage.co/query?function=NEWS_SENTIMENT&tickers={ticker_name}&apikey={av_api_key}",
+    "alphavantage_insider_transactions": "https://www.alphavantage.co/query?function=INSIDER_TRANSACTIONS&symbol={ticker_name}&apikey={av_api_key}",
+    "alphavantage_earnings_call_transcript": "https://www.alphavantage.co/query?function=EARNINGS_CALL_TRANSCRIPT&symbol={ticker_name}&quarter={last_quarter}&apikey={av_api_key}",
+    "finnhub_general_news": "finnhub_client.general_news(category={category})",
+    "finnhub_company_news": "finnhub_client.company_news(symbol={ticker_name}, _from={start_date}, to={end_date})",
+    "finnhub_company_basic_financials": "finnhub_client.company_basic_financials(symbol={ticker_name}, metric={metric})",
+    "finnhub_stock_insider_sentiment": "finnhub_client.stock_insider_sentiment(symbol={ticker_name}, _from={start_date}, to={end_date})",
+    "finnhub_recommendation_trends": "finnhub_client.recommendation_trends(symbol={ticker_name})",
+    "finnhub_company_earnings": "finnhub_client.company_earnings(symbol={ticker_name})",
+    "finnhub_earnings_calendar": "finnhub_client.earnings_calendar(_from={start_date}, to={end_date}, symbol={ticker_name}, international=False)"
+}

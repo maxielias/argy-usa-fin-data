@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-12-09T19:09:45.747458",
+  "url": "data\\2025.12.05_Tarifario-Web_PF.v1-1.pdf",
+  "banco": "BANCO DEL SOL",
+  "source_url": "data\\2025.12.05_Tarifario-Web_PF.v1-1.pdf",
+  "currencies": {
+    "PESOS": [
+      {
+        "monto": null,
+        "plazo": "120 días",
+        "tna": 3.25,
+        "tea": 3.29,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "150 días",
+        "tna": 3.75,
+        "tea": 3.79,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "180 días",
+        "tna": 4.0,
+        "tea": 4.04,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "270 días",
+        "tna": 4.5,
+        "tea": 4.53,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "30 días",
+        "tna": 27.0,
+        "tea": 30.61,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "365 días",
+        "tna": 5.0,
+        "tea": 5.0,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "60 días",
+        "tna": 26.0,
+        "tea": 28.99,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "90 días",
+        "tna": 25.0,
+        "tea": 27.46,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      }
+    ]
+  }
+}

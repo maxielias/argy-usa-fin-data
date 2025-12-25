@@ -1,0 +1,239 @@
+{
+  "timestamp": "2025-12-11T07:31:29.997838",
+  "source": "BCRA",
+  "source_url": "https://www.bcra.gob.ar/BCRAyVos/Plazos_fijos_online.asp",
+  "rates": [
+    {
+      "banco": "Banco De La Nacion Argentina",
+      "categoria": "Diez bancos con mayor volumen de dep�sitos",
+      "tna_clientes": 22.5,
+      "tna_no_clientes": null,
+      "plazo_dias": 30,
+      "enlace": null
+    },
+    {
+      "banco": "Banco Santander Argentina Sociedad Anonima",
+      "categoria": "Diez bancos con mayor volumen de dep�sitos",
+      "tna_clientes": 21.0,
+      "tna_no_clientes": null,
+      "plazo_dias": 30,
+      "enlace": null
+    },
+    {
+      "banco": "Banco De Galicia Y Buenos Aires S.A.",
+      "categoria": "Diez bancos con mayor volumen de dep�sitos",
+      "tna_clientes": 21.0,
+      "tna_no_clientes": null,
+      "plazo_dias": 30,
+      "enlace": null
+    },
+    {
+      "banco": "Banco De La Provincia De Buenos Aires",
+      "categoria": "Diez bancos con mayor volumen de dep�sitos",
+      "tna_clientes": 23.0,
+      "tna_no_clientes": null,
+      "plazo_dias": 30,
+      "enlace": null
+    },
+    {
+      "banco": "Banco Bbva Argentina S.A.",
+      "categoria": "Diez bancos con mayor volumen de dep�sitos",
+      "tna_clientes": 21.0,
+      "tna_no_clientes": null,
+      "plazo_dias": 30,
+      "enlace": null
+    },
+    {
+      "banco": "Banco Macro S.A.",
+      "categoria": "Diez bancos con mayor volumen de dep�sitos",
+      "tna_clientes": 23.0,
+      "tna_no_clientes": null,
+      "plazo_dias": 30,
+      "enlace": null
+    },
+    {
+      "banco": "Banco Credicoop Cooperativo Limitado",
+      "categoria": "Diez bancos con mayor volumen de dep�sitos",
+      "tna_clientes": 23.0,
+      "tna_no_clientes": 23.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.bancocredicoop.coop/personas/solicitud-de-plazo-fijo"
+    },
+    {
+      "banco": "Industrial And Commercial Bank Of China (Argentina) S.A.U.",
+      "categoria": "Diez bancos con mayor volumen de dep�sitos",
+      "tna_clientes": 24.0,
+      "tna_no_clientes": null,
+      "plazo_dias": 30,
+      "enlace": null
+    },
+    {
+      "banco": "Banco De La Ciudad De Buenos Aires",
+      "categoria": "Diez bancos con mayor volumen de dep�sitos",
+      "tna_clientes": 22.0,
+      "tna_no_clientes": null,
+      "plazo_dias": 30,
+      "enlace": null
+    },
+    {
+      "banco": "Banco Bica Sociedad Anonima",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 26.0,
+      "tna_no_clientes": 26.0,
+      "plazo_dias": 30,
+      "enlace": "https://plazofijo.bancobica.com.ar/"
+    },
+    {
+      "banco": "Banco Cmf S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 27.0,
+      "tna_no_clientes": 27.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.bancocmf.com.ar/plazo-fijo-web-2/"
+    },
+    {
+      "banco": "Banco Comafi Sociedad Anonima",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 22.0,
+      "tna_no_clientes": 22.0,
+      "plazo_dias": 30,
+      "enlace": "https://plazofijodigital.comafi.com.ar/#/simulator/form"
+    },
+    {
+      "banco": "Banco De Comercio S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 27.0,
+      "tna_no_clientes": 27.0,
+      "plazo_dias": 30,
+      "enlace": "https://bancodecomercio.com.ar/plazo-fijo-web"
+    },
+    {
+      "banco": "Banco De Corrientes S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 25.0,
+      "tna_no_clientes": 25.0,
+      "plazo_dias": 30,
+      "enlace": "https://aplicativos.bancodecorrientes.com.ar/sitio/clientes_solicitud-pf.php"
+    },
+    {
+      "banco": "Banco De Formosa S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 23.0,
+      "tna_no_clientes": 23.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.bancoformosa.com.ar/simulador-plazo-fijo.aspx"
+    },
+    {
+      "banco": "Banco De La Provincia De Cordoba S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 25.0,
+      "tna_no_clientes": 25.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.bancor.com.ar/737_plazofijovirtual"
+    },
+    {
+      "banco": "Banco Del Chubut S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 26.5,
+      "tna_no_clientes": 26.5,
+      "plazo_dias": 30,
+      "enlace": "https://www.bancochubut.com.ar/webinstitucional/personas/inversiones/inversionesbch/plazo_fijo_noclientes"
+    },
+    {
+      "banco": "Banco Del Sol S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 24.0,
+      "tna_no_clientes": 24.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.bancodelsol.com/"
+    },
+    {
+      "banco": "Banco Dino S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 22.0,
+      "tna_no_clientes": 22.0,
+      "plazo_dias": 30,
+      "enlace": "https://bancodino.com/personas/plazo-fijo/"
+    },
+    {
+      "banco": "Banco Hipotecario S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 24.0,
+      "tna_no_clientes": 27.0,
+      "plazo_dias": 30,
+      "enlace": "https://buhobank.com/onboarding/"
+    },
+    {
+      "banco": "Banco Julio Sociedad Anonima",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 26.5,
+      "tna_no_clientes": 26.5,
+      "plazo_dias": 30,
+      "enlace": "https://plazofijo.bancojulio.com.ar"
+    },
+    {
+      "banco": "Banco Mariva S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 25.75,
+      "tna_no_clientes": 25.75,
+      "plazo_dias": 30,
+      "enlace": "https://pfweb.mariva.com.ar/"
+    },
+    {
+      "banco": "Banco Masventas S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 23.0,
+      "tna_no_clientes": 23.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.bancomasventas.com.ar/plazo-fijo-no-clientes/"
+    },
+    {
+      "banco": "Banco Meridian S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 28.5,
+      "tna_no_clientes": 28.5,
+      "plazo_dias": 30,
+      "enlace": "https://www.bancomeridian.com.ar/OnlineTermDeposit/Simulation"
+    },
+    {
+      "banco": "Banco Provincia De Tierra Del Fuego",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 27.0,
+      "tna_no_clientes": 23.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.btf.com.ar/contacto/solicitud_pf_web/"
+    },
+    {
+      "banco": "Banco Voii S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 28.0,
+      "tna_no_clientes": 28.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.voii.com.ar/plazo-fijo-web/"
+    },
+    {
+      "banco": "Bibank S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 27.0,
+      "tna_no_clientes": 27.0,
+      "plazo_dias": 30,
+      "enlace": "https://bibank.com.ar/plazo-fijo-personas/"
+    },
+    {
+      "banco": "Cr�Dito Regional Compa��A Financiera S.A.U.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 28.5,
+      "tna_no_clientes": 28.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.creditoregional.com.ar/solplazofijoweb.html"
+    },
+    {
+      "banco": "Reba Compa�Ia Financiera S.A.",
+      "categoria": "Otros bancos que informan tasa de plazo fijo online para no clientes",
+      "tna_clientes": 26.0,
+      "tna_no_clientes": 26.0,
+      "plazo_dias": 30,
+      "enlace": "https://www.reba.com.ar/plazo-fijo/?utm_source=web&utm_medium=bcra&utm_campaign=cantidad-visitas-bcra&utm_id=plazo-fijo-bcra"
+    }
+  ]
+}

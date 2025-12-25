@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-12-09T19:23:38.219760",
+  "url": "https://www.macro.com.ar/1517360615001",
+  "banco": "MACRO",
+  "source_url": "https://www.macro.com.ar/1517360615001",
+  "currencies": {
+    "PESOS": [
+      {
+        "monto": null,
+        "plazo": "119 días",
+        "tna": 23.0,
+        "tea": 25.07,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "179 días",
+        "tna": 23.0,
+        "tea": 24.82,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "270 días",
+        "tna": 22.0,
+        "tea": 23.23,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "35 días",
+        "tna": 24.0,
+        "tea": 26.83,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "365 días",
+        "tna": 22.0,
+        "tea": 22.6,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "44 días",
+        "tna": 24.0,
+        "tea": 26.77,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "59 días",
+        "tna": 24.0,
+        "tea": 26.68,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "89 días",
+        "tna": 24.0,
+        "tea": 26.54,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      }
+    ]
+  }
+}

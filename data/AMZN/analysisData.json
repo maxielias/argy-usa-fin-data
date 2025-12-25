@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614845,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 55.6306
+  },
+  {
+    "timestamp": 1766614785,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 31.5671
+  },
+  {
+    "timestamp": 1766614725,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 27.8459
+  },
+  {
+    "timestamp": 1766614665,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 32.3868
+  },
+  {
+    "timestamp": 1766614605,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 41.3476
+  },
+  {
+    "timestamp": 1766614545,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 98.8411
+  },
+  {
+    "timestamp": 1766614485,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 44.9681
+  },
+  {
+    "timestamp": 1766614425,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 97.6298
+  },
+  {
+    "timestamp": 1766614365,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 98.1473
+  },
+  {
+    "timestamp": 1766614305,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 50.7933
+  },
+  {
+    "timestamp": 1766614245,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 35.0808
+  },
+  {
+    "timestamp": 1766614185,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 60.1042
+  },
+  {
+    "timestamp": 1766614125,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 30.4982
+  },
+  {
+    "timestamp": 1766614065,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 54.5071
+  },
+  {
+    "timestamp": 1766614005,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 28.4111
+  },
+  {
+    "timestamp": 1766613945,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 77.1067
+  },
+  {
+    "timestamp": 1766613885,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 76.8112
+  },
+  {
+    "timestamp": 1766613825,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 33.6507
+  },
+  {
+    "timestamp": 1766613765,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 38.5262
+  },
+  {
+    "timestamp": 1766613705,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 1.7975
+  },
+  {
+    "timestamp": 1766613645,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 22.2047
+  },
+  {
+    "timestamp": 1766613585,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 75.7055
+  },
+  {
+    "timestamp": 1766613525,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 3.6205
+  },
+  {
+    "timestamp": 1766613465,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 72.7386
+  },
+  {
+    "timestamp": 1766613405,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 46.7671
+  },
+  {
+    "timestamp": 1766613345,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 39.8215
+  },
+  {
+    "timestamp": 1766613285,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 54.5068
+  },
+  {
+    "timestamp": 1766613225,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 27.1314
+  },
+  {
+    "timestamp": 1766613165,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 44.8891
+  },
+  {
+    "timestamp": 1766613105,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 37.0781
+  },
+  {
+    "timestamp": 1766613045,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 77.5442
+  },
+  {
+    "timestamp": 1766612985,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 21.9392
+  },
+  {
+    "timestamp": 1766612925,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 18.7089
+  },
+  {
+    "timestamp": 1766612865,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 47.6408
+  },
+  {
+    "timestamp": 1766612805,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 63.5047
+  },
+  {
+    "timestamp": 1766612745,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 72.4354
+  },
+  {
+    "timestamp": 1766612685,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 13.0344
+  },
+  {
+    "timestamp": 1766612625,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 92.1301
+  },
+  {
+    "timestamp": 1766612565,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 73.4097
+  },
+  {
+    "timestamp": 1766612505,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 26.6571
+  },
+  {
+    "timestamp": 1766612445,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 43.3564
+  },
+  {
+    "timestamp": 1766612385,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 74.3455
+  },
+  {
+    "timestamp": 1766612325,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 57.8751
+  },
+  {
+    "timestamp": 1766612265,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 40.5823
+  },
+  {
+    "timestamp": 1766612205,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 95.8749
+  },
+  {
+    "timestamp": 1766612145,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 47.5618
+  },
+  {
+    "timestamp": 1766612085,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 74.5544
+  },
+  {
+    "timestamp": 1766612025,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 98.5014
+  },
+  {
+    "timestamp": 1766611965,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 77.7686
+  },
+  {
+    "timestamp": 1766611905,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 30.0278
+  },
+  {
+    "timestamp": 1766611845,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 39.6398
+  },
+  {
+    "timestamp": 1766611785,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 40.1156
+  },
+  {
+    "timestamp": 1766611725,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 59.9284
+  },
+  {
+    "timestamp": 1766611665,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 67.2447
+  },
+  {
+    "timestamp": 1766611605,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 96.6816
+  },
+  {
+    "timestamp": 1766611545,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 14.5479
+  },
+  {
+    "timestamp": 1766611485,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 19.6062
+  },
+  {
+    "timestamp": 1766611425,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 81.2068
+  },
+  {
+    "timestamp": 1766611365,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 94.0847
+  },
+  {
+    "timestamp": 1766611305,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 69.9523
+  },
+  {
+    "timestamp": 1766611245,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 77.6088
+  },
+  {
+    "timestamp": 1766611185,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 43.5764
+  },
+  {
+    "timestamp": 1766611125,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 91.727
+  },
+  {
+    "timestamp": 1766611065,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 55.8651
+  },
+  {
+    "timestamp": 1766611005,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 56.8336
+  },
+  {
+    "timestamp": 1766610945,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 71.2793
+  },
+  {
+    "timestamp": 1766610885,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 30.758
+  },
+  {
+    "timestamp": 1766610825,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 4.4478
+  },
+  {
+    "timestamp": 1766610765,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 66.0245
+  },
+  {
+    "timestamp": 1766610705,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 98.2955
+  },
+  {
+    "timestamp": 1766610645,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 49.0743
+  },
+  {
+    "timestamp": 1766610585,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 27.3269
+  },
+  {
+    "timestamp": 1766610525,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 0.6043
+  },
+  {
+    "timestamp": 1766610465,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 71.7061
+  },
+  {
+    "timestamp": 1766610405,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 91.9271
+  },
+  {
+    "timestamp": 1766610345,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 33.8343
+  },
+  {
+    "timestamp": 1766610285,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 14.4279
+  },
+  {
+    "timestamp": 1766610225,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 12.4923
+  },
+  {
+    "timestamp": 1766610165,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 50.3716
+  },
+  {
+    "timestamp": 1766610105,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 57.8178
+  },
+  {
+    "timestamp": 1766610045,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 28.0294
+  },
+  {
+    "timestamp": 1766609985,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 52.5023
+  },
+  {
+    "timestamp": 1766609925,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 2.2005
+  },
+  {
+    "timestamp": 1766609865,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 73.9633
+  },
+  {
+    "timestamp": 1766609805,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 70.7238
+  },
+  {
+    "timestamp": 1766609745,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 39.1951
+  },
+  {
+    "timestamp": 1766609685,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 59.1313
+  },
+  {
+    "timestamp": 1766609625,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 79.7492
+  },
+  {
+    "timestamp": 1766609565,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 23.081
+  },
+  {
+    "timestamp": 1766609505,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 19.1073
+  },
+  {
+    "timestamp": 1766609445,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 53.9418
+  },
+  {
+    "timestamp": 1766609385,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 54.1909
+  },
+  {
+    "timestamp": 1766609325,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 98.1765
+  },
+  {
+    "timestamp": 1766609265,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 8.4789
+  },
+  {
+    "timestamp": 1766609205,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 77.8756
+  },
+  {
+    "timestamp": 1766609145,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 58.4812
+  },
+  {
+    "timestamp": 1766609085,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 12.1511
+  },
+  {
+    "timestamp": 1766609025,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 52.7465
+  },
+  {
+    "timestamp": 1766608965,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 76.4112
+  },
+  {
+    "timestamp": 1766608905,
+    "ticker": "AMZN",
+    "method": "analysisData",
+    "value": 90.9163
+  }
+]

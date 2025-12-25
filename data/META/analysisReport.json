@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614753,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 29.7978
+  },
+  {
+    "timestamp": 1766614693,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 37.8401
+  },
+  {
+    "timestamp": 1766614633,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 14.0127
+  },
+  {
+    "timestamp": 1766614573,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 81.1126
+  },
+  {
+    "timestamp": 1766614513,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 62.0794
+  },
+  {
+    "timestamp": 1766614453,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 76.2277
+  },
+  {
+    "timestamp": 1766614393,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 72.7939
+  },
+  {
+    "timestamp": 1766614333,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 15.6617
+  },
+  {
+    "timestamp": 1766614273,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 95.608
+  },
+  {
+    "timestamp": 1766614213,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 55.0018
+  },
+  {
+    "timestamp": 1766614153,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 89.3574
+  },
+  {
+    "timestamp": 1766614093,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 93.4898
+  },
+  {
+    "timestamp": 1766614033,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 6.5382
+  },
+  {
+    "timestamp": 1766613973,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 46.9042
+  },
+  {
+    "timestamp": 1766613913,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 13.4111
+  },
+  {
+    "timestamp": 1766613853,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 34.9129
+  },
+  {
+    "timestamp": 1766613793,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 51.3341
+  },
+  {
+    "timestamp": 1766613733,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 62.3785
+  },
+  {
+    "timestamp": 1766613673,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 62.1991
+  },
+  {
+    "timestamp": 1766613613,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 18.8694
+  },
+  {
+    "timestamp": 1766613553,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 25.9058
+  },
+  {
+    "timestamp": 1766613493,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 24.8332
+  },
+  {
+    "timestamp": 1766613433,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 3.3742
+  },
+  {
+    "timestamp": 1766613373,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 29.9299
+  },
+  {
+    "timestamp": 1766613313,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 99.4714
+  },
+  {
+    "timestamp": 1766613253,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 27.1986
+  },
+  {
+    "timestamp": 1766613193,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 4.5659
+  },
+  {
+    "timestamp": 1766613133,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 74.4926
+  },
+  {
+    "timestamp": 1766613073,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 87.4213
+  },
+  {
+    "timestamp": 1766613013,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 22.6014
+  },
+  {
+    "timestamp": 1766612953,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 58.3559
+  },
+  {
+    "timestamp": 1766612893,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 78.0566
+  },
+  {
+    "timestamp": 1766612833,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 97.2314
+  },
+  {
+    "timestamp": 1766612773,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 19.7333
+  },
+  {
+    "timestamp": 1766612713,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 14.2862
+  },
+  {
+    "timestamp": 1766612653,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 47.5497
+  },
+  {
+    "timestamp": 1766612593,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 50.0543
+  },
+  {
+    "timestamp": 1766612533,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 27.0131
+  },
+  {
+    "timestamp": 1766612473,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 58.6337
+  },
+  {
+    "timestamp": 1766612413,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 57.6014
+  },
+  {
+    "timestamp": 1766612353,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 30.1018
+  },
+  {
+    "timestamp": 1766612293,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 39.2323
+  },
+  {
+    "timestamp": 1766612233,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 43.3753
+  },
+  {
+    "timestamp": 1766612173,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 77.1239
+  },
+  {
+    "timestamp": 1766612113,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 57.4166
+  },
+  {
+    "timestamp": 1766612053,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 30.7335
+  },
+  {
+    "timestamp": 1766611993,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 26.5299
+  },
+  {
+    "timestamp": 1766611933,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 4.2553
+  },
+  {
+    "timestamp": 1766611873,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 87.3978
+  },
+  {
+    "timestamp": 1766611813,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 20.7608
+  },
+  {
+    "timestamp": 1766611753,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 35.2195
+  },
+  {
+    "timestamp": 1766611693,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 19.5418
+  },
+  {
+    "timestamp": 1766611633,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 25.8416
+  },
+  {
+    "timestamp": 1766611573,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 53.3085
+  },
+  {
+    "timestamp": 1766611513,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 24.8934
+  },
+  {
+    "timestamp": 1766611453,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 30.6668
+  },
+  {
+    "timestamp": 1766611393,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 92.7021
+  },
+  {
+    "timestamp": 1766611333,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 52.4668
+  },
+  {
+    "timestamp": 1766611273,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 25.9427
+  },
+  {
+    "timestamp": 1766611213,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 95.5052
+  },
+  {
+    "timestamp": 1766611153,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 94.2936
+  },
+  {
+    "timestamp": 1766611093,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 86.7395
+  },
+  {
+    "timestamp": 1766611033,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 73.8014
+  },
+  {
+    "timestamp": 1766610973,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 46.4167
+  },
+  {
+    "timestamp": 1766610913,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 36.226
+  },
+  {
+    "timestamp": 1766610853,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 29.2193
+  },
+  {
+    "timestamp": 1766610793,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 0.2777
+  },
+  {
+    "timestamp": 1766610733,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 24.6062
+  },
+  {
+    "timestamp": 1766610673,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 0.1325
+  },
+  {
+    "timestamp": 1766610613,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 72.587
+  },
+  {
+    "timestamp": 1766610553,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 81.0819
+  },
+  {
+    "timestamp": 1766610493,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 94.8184
+  },
+  {
+    "timestamp": 1766610433,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 0.8678
+  },
+  {
+    "timestamp": 1766610373,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 12.4017
+  },
+  {
+    "timestamp": 1766610313,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 79.6547
+  },
+  {
+    "timestamp": 1766610253,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 74.8497
+  },
+  {
+    "timestamp": 1766610193,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 78.3495
+  },
+  {
+    "timestamp": 1766610133,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 92.5072
+  },
+  {
+    "timestamp": 1766610073,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 66.9665
+  },
+  {
+    "timestamp": 1766610013,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 90.7906
+  },
+  {
+    "timestamp": 1766609953,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 44.8936
+  },
+  {
+    "timestamp": 1766609893,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 25.0318
+  },
+  {
+    "timestamp": 1766609833,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 96.8697
+  },
+  {
+    "timestamp": 1766609773,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 10.2807
+  },
+  {
+    "timestamp": 1766609713,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 16.3625
+  },
+  {
+    "timestamp": 1766609653,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 52.9526
+  },
+  {
+    "timestamp": 1766609593,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 78.0501
+  },
+  {
+    "timestamp": 1766609533,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 42.7207
+  },
+  {
+    "timestamp": 1766609473,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 51.6921
+  },
+  {
+    "timestamp": 1766609413,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 66.1411
+  },
+  {
+    "timestamp": 1766609353,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 98.3155
+  },
+  {
+    "timestamp": 1766609293,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 89.6948
+  },
+  {
+    "timestamp": 1766609233,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 6.7847
+  },
+  {
+    "timestamp": 1766609173,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 89.7891
+  },
+  {
+    "timestamp": 1766609113,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 42.3519
+  },
+  {
+    "timestamp": 1766609053,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 88.1102
+  },
+  {
+    "timestamp": 1766608993,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 87.325
+  },
+  {
+    "timestamp": 1766608933,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 96.8826
+  },
+  {
+    "timestamp": 1766608873,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 25.2507
+  },
+  {
+    "timestamp": 1766608813,
+    "ticker": "META",
+    "method": "analysisReport",
+    "value": 54.2115
+  }
+]

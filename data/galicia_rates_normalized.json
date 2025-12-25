@@ -1,0 +1,140 @@
+{
+  "timestamp": "2025-12-08T23:31:24.824795",
+  "url": "https://www.galicia.ar/services/plazofijo",
+  "banco": "Galicia",
+  "source_url": "https://www.galicia.ar/services/plazofijo",
+  "currencies": {
+    "PESOS": [
+      {
+        "monto": 1000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 1017260.27,
+        "intereses": 17260.27,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 2000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 2034520.55,
+        "intereses": 34520.55,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 3000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 3051780.82,
+        "intereses": 51780.82,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 4000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 4069041.1,
+        "intereses": 69041.1,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 5000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 5086301.37,
+        "intereses": 86301.37,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 6000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 6103561.64,
+        "intereses": 103561.64,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 7000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 7120821.92,
+        "intereses": 120821.92,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 8000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 8138082.19,
+        "intereses": 138082.19,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 9000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 9155342.47,
+        "intereses": 155342.47,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 10000000.0,
+        "plazo": "30 días",
+        "tna": 21.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 10172602.74,
+        "intereses": 172602.74,
+        "vencimiento": "07/01/2026"
+      },
+      {
+        "monto": 1000000.0,
+        "plazo": "60 días",
+        "tna": 22.5,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 1036986.3,
+        "intereses": 36986.3,
+        "vencimiento": "06/02/2026"
+      },
+      {
+        "monto": 1000000.0,
+        "plazo": "90 días",
+        "tna": 23.5,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 1057945.21,
+        "intereses": 57945.21,
+        "vencimiento": "08/03/2026"
+      },
+      {
+        "monto": 1000000.0,
+        "plazo": "180 días",
+        "tna": 23.5,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": 1143013.7,
+        "intereses": 143013.7,
+        "vencimiento": "06/06/2026"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "timestamp": "2025-12-11T18:48:50.538349",
+  "banco": "BANCOCHUBUT",
+  "source_url": "https://www.bancochubut.com.ar/webinstitucional/personas/inversiones/inversionesbch/plazo_fijo",
+  "rates": [
+    {
+      "plazo": "30-59 días",
+      "plazo_min": 30,
+      "plazo_max": 59,
+      "plazo_promedio": 44,
+      "tna": 22.5,
+      "tea": 24.98,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "30-59 días",
+      "plazo_min": 30,
+      "plazo_max": 59,
+      "plazo_promedio": 44,
+      "tna": 26.5,
+      "tea": 29.97,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "30-89 días",
+      "plazo_min": 30,
+      "plazo_max": 89,
+      "plazo_promedio": 60,
+      "tna": 22.0,
+      "tea": 24.36,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "60-999 días",
+      "plazo_min": 60,
+      "plazo_max": 999,
+      "plazo_promedio": 530,
+      "tna": 25.5,
+      "tea": 28.71,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "60-999 días",
+      "plazo_min": 60,
+      "plazo_max": 999,
+      "plazo_promedio": 530,
+      "tna": 29.5,
+      "tea": 33.84,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    },
+    {
+      "plazo": "90-999 días",
+      "plazo_min": 90,
+      "plazo_max": 999,
+      "plazo_promedio": 544,
+      "tna": 20.5,
+      "tea": 22.54,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "11/12/2025"
+    }
+  ]
+}

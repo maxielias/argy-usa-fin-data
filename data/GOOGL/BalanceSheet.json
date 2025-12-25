@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614845,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 41.7094
+  },
+  {
+    "timestamp": 1766614785,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 22.1575
+  },
+  {
+    "timestamp": 1766614725,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 88.7501
+  },
+  {
+    "timestamp": 1766614665,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 88.2694
+  },
+  {
+    "timestamp": 1766614605,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 42.9135
+  },
+  {
+    "timestamp": 1766614545,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 34.1209
+  },
+  {
+    "timestamp": 1766614485,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 65.0071
+  },
+  {
+    "timestamp": 1766614425,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 21.5307
+  },
+  {
+    "timestamp": 1766614365,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 88.3059
+  },
+  {
+    "timestamp": 1766614305,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 61.0917
+  },
+  {
+    "timestamp": 1766614245,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 18.8059
+  },
+  {
+    "timestamp": 1766614185,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 7.4482
+  },
+  {
+    "timestamp": 1766614125,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 89.1031
+  },
+  {
+    "timestamp": 1766614065,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 81.1142
+  },
+  {
+    "timestamp": 1766614005,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 82.7596
+  },
+  {
+    "timestamp": 1766613945,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 56.4205
+  },
+  {
+    "timestamp": 1766613885,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 29.3955
+  },
+  {
+    "timestamp": 1766613825,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 22.8125
+  },
+  {
+    "timestamp": 1766613765,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 29.3761
+  },
+  {
+    "timestamp": 1766613705,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 38.232
+  },
+  {
+    "timestamp": 1766613645,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 86.418
+  },
+  {
+    "timestamp": 1766613585,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 99.5686
+  },
+  {
+    "timestamp": 1766613525,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 42.6904
+  },
+  {
+    "timestamp": 1766613465,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 70.2733
+  },
+  {
+    "timestamp": 1766613405,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 66.7086
+  },
+  {
+    "timestamp": 1766613345,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 48.5691
+  },
+  {
+    "timestamp": 1766613285,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 97.9319
+  },
+  {
+    "timestamp": 1766613225,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 78.193
+  },
+  {
+    "timestamp": 1766613165,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 75.6026
+  },
+  {
+    "timestamp": 1766613105,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 95.5476
+  },
+  {
+    "timestamp": 1766613045,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 32.7265
+  },
+  {
+    "timestamp": 1766612985,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 67.1345
+  },
+  {
+    "timestamp": 1766612925,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 38.5057
+  },
+  {
+    "timestamp": 1766612865,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 0.2003
+  },
+  {
+    "timestamp": 1766612805,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 2.3952
+  },
+  {
+    "timestamp": 1766612745,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 49.7893
+  },
+  {
+    "timestamp": 1766612685,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 94.3219
+  },
+  {
+    "timestamp": 1766612625,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 29.4058
+  },
+  {
+    "timestamp": 1766612565,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 85.7488
+  },
+  {
+    "timestamp": 1766612505,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 81.3112
+  },
+  {
+    "timestamp": 1766612445,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 75.38
+  },
+  {
+    "timestamp": 1766612385,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 8.5075
+  },
+  {
+    "timestamp": 1766612325,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 48.739
+  },
+  {
+    "timestamp": 1766612265,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 74.7731
+  },
+  {
+    "timestamp": 1766612205,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 68.4832
+  },
+  {
+    "timestamp": 1766612145,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 79.757
+  },
+  {
+    "timestamp": 1766612085,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 15.125
+  },
+  {
+    "timestamp": 1766612025,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 77.8467
+  },
+  {
+    "timestamp": 1766611965,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 62.3255
+  },
+  {
+    "timestamp": 1766611905,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 19.2081
+  },
+  {
+    "timestamp": 1766611845,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 22.8427
+  },
+  {
+    "timestamp": 1766611785,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 66.1307
+  },
+  {
+    "timestamp": 1766611725,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 60.621
+  },
+  {
+    "timestamp": 1766611665,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 22.4269
+  },
+  {
+    "timestamp": 1766611605,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 66.4244
+  },
+  {
+    "timestamp": 1766611545,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 46.6133
+  },
+  {
+    "timestamp": 1766611485,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 0.9926
+  },
+  {
+    "timestamp": 1766611425,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 38.3272
+  },
+  {
+    "timestamp": 1766611365,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 33.0291
+  },
+  {
+    "timestamp": 1766611305,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 19.8882
+  },
+  {
+    "timestamp": 1766611245,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 3.3284
+  },
+  {
+    "timestamp": 1766611185,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 5.9236
+  },
+  {
+    "timestamp": 1766611125,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 74.6299
+  },
+  {
+    "timestamp": 1766611065,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 31.9297
+  },
+  {
+    "timestamp": 1766611005,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 45.2978
+  },
+  {
+    "timestamp": 1766610945,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 34.2403
+  },
+  {
+    "timestamp": 1766610885,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 9.916
+  },
+  {
+    "timestamp": 1766610825,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 7.3425
+  },
+  {
+    "timestamp": 1766610765,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 18.8377
+  },
+  {
+    "timestamp": 1766610705,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 84.6764
+  },
+  {
+    "timestamp": 1766610645,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 8.8477
+  },
+  {
+    "timestamp": 1766610585,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 45.0596
+  },
+  {
+    "timestamp": 1766610525,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 50.8571
+  },
+  {
+    "timestamp": 1766610465,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 21.5511
+  },
+  {
+    "timestamp": 1766610405,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 73.3895
+  },
+  {
+    "timestamp": 1766610345,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 7.226
+  },
+  {
+    "timestamp": 1766610285,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 47.8447
+  },
+  {
+    "timestamp": 1766610225,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 25.6769
+  },
+  {
+    "timestamp": 1766610165,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 65.0194
+  },
+  {
+    "timestamp": 1766610105,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 73.4499
+  },
+  {
+    "timestamp": 1766610045,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 33.8282
+  },
+  {
+    "timestamp": 1766609985,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 72.8153
+  },
+  {
+    "timestamp": 1766609925,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 29.8081
+  },
+  {
+    "timestamp": 1766609865,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 32.9107
+  },
+  {
+    "timestamp": 1766609805,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 8.7957
+  },
+  {
+    "timestamp": 1766609745,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 4.6516
+  },
+  {
+    "timestamp": 1766609685,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 23.9101
+  },
+  {
+    "timestamp": 1766609625,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 76.8433
+  },
+  {
+    "timestamp": 1766609565,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 21.7189
+  },
+  {
+    "timestamp": 1766609505,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 31.6906
+  },
+  {
+    "timestamp": 1766609445,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 76.3629
+  },
+  {
+    "timestamp": 1766609385,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 65.9111
+  },
+  {
+    "timestamp": 1766609325,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 47.271
+  },
+  {
+    "timestamp": 1766609265,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 77.7481
+  },
+  {
+    "timestamp": 1766609205,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 75.5404
+  },
+  {
+    "timestamp": 1766609145,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 12.0083
+  },
+  {
+    "timestamp": 1766609085,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 72.528
+  },
+  {
+    "timestamp": 1766609025,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 1.5634
+  },
+  {
+    "timestamp": 1766608965,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 48.1426
+  },
+  {
+    "timestamp": 1766608905,
+    "ticker": "GOOGL",
+    "method": "BalanceSheet",
+    "value": 29.5656
+  }
+]

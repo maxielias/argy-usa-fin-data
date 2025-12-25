@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614844,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 80.2948
+  },
+  {
+    "timestamp": 1766614784,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 18.4087
+  },
+  {
+    "timestamp": 1766614724,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 59.8458
+  },
+  {
+    "timestamp": 1766614664,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 43.108
+  },
+  {
+    "timestamp": 1766614604,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 57.58
+  },
+  {
+    "timestamp": 1766614544,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 0.4447
+  },
+  {
+    "timestamp": 1766614484,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 24.9647
+  },
+  {
+    "timestamp": 1766614424,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 8.8618
+  },
+  {
+    "timestamp": 1766614364,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 78.743
+  },
+  {
+    "timestamp": 1766614304,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 65.6833
+  },
+  {
+    "timestamp": 1766614244,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 38.6367
+  },
+  {
+    "timestamp": 1766614184,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 63.5482
+  },
+  {
+    "timestamp": 1766614124,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 8.7039
+  },
+  {
+    "timestamp": 1766614064,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 92.9997
+  },
+  {
+    "timestamp": 1766614004,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 44.4492
+  },
+  {
+    "timestamp": 1766613944,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 73.5158
+  },
+  {
+    "timestamp": 1766613884,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 46.2289
+  },
+  {
+    "timestamp": 1766613824,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 97.3949
+  },
+  {
+    "timestamp": 1766613764,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 83.519
+  },
+  {
+    "timestamp": 1766613704,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 78.0628
+  },
+  {
+    "timestamp": 1766613644,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 13.4909
+  },
+  {
+    "timestamp": 1766613584,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 28.9877
+  },
+  {
+    "timestamp": 1766613524,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 34.6916
+  },
+  {
+    "timestamp": 1766613464,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 80.1126
+  },
+  {
+    "timestamp": 1766613404,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 25.5121
+  },
+  {
+    "timestamp": 1766613344,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 71.6588
+  },
+  {
+    "timestamp": 1766613284,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 70.3997
+  },
+  {
+    "timestamp": 1766613224,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 30.1852
+  },
+  {
+    "timestamp": 1766613164,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 96.3578
+  },
+  {
+    "timestamp": 1766613104,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 71.3377
+  },
+  {
+    "timestamp": 1766613044,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 55.9966
+  },
+  {
+    "timestamp": 1766612984,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 32.4701
+  },
+  {
+    "timestamp": 1766612924,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 53.749
+  },
+  {
+    "timestamp": 1766612864,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 41.0946
+  },
+  {
+    "timestamp": 1766612804,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 95.8301
+  },
+  {
+    "timestamp": 1766612744,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 5.4631
+  },
+  {
+    "timestamp": 1766612684,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 1.3955
+  },
+  {
+    "timestamp": 1766612624,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 55.9764
+  },
+  {
+    "timestamp": 1766612564,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 94.114
+  },
+  {
+    "timestamp": 1766612504,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 13.054
+  },
+  {
+    "timestamp": 1766612444,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 9.0056
+  },
+  {
+    "timestamp": 1766612384,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 51.0252
+  },
+  {
+    "timestamp": 1766612324,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 73.8004
+  },
+  {
+    "timestamp": 1766612264,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 21.9888
+  },
+  {
+    "timestamp": 1766612204,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 85.7934
+  },
+  {
+    "timestamp": 1766612144,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 56.3088
+  },
+  {
+    "timestamp": 1766612084,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 18.7384
+  },
+  {
+    "timestamp": 1766612024,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 21.3329
+  },
+  {
+    "timestamp": 1766611964,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 89.9533
+  },
+  {
+    "timestamp": 1766611904,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 98.7963
+  },
+  {
+    "timestamp": 1766611844,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 36.359
+  },
+  {
+    "timestamp": 1766611784,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 94.569
+  },
+  {
+    "timestamp": 1766611724,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 15.3045
+  },
+  {
+    "timestamp": 1766611664,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 2.5843
+  },
+  {
+    "timestamp": 1766611604,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 54.2892
+  },
+  {
+    "timestamp": 1766611544,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 97.9527
+  },
+  {
+    "timestamp": 1766611484,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 94.0203
+  },
+  {
+    "timestamp": 1766611424,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 47.9522
+  },
+  {
+    "timestamp": 1766611364,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 49.5663
+  },
+  {
+    "timestamp": 1766611304,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 53.624
+  },
+  {
+    "timestamp": 1766611244,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 24.6761
+  },
+  {
+    "timestamp": 1766611184,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 67.2572
+  },
+  {
+    "timestamp": 1766611124,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 10.6167
+  },
+  {
+    "timestamp": 1766611064,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 75.144
+  },
+  {
+    "timestamp": 1766611004,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 91.4593
+  },
+  {
+    "timestamp": 1766610944,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 15.685
+  },
+  {
+    "timestamp": 1766610884,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 9.4286
+  },
+  {
+    "timestamp": 1766610824,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 36.258
+  },
+  {
+    "timestamp": 1766610764,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 24.7636
+  },
+  {
+    "timestamp": 1766610704,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 52.9537
+  },
+  {
+    "timestamp": 1766610644,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 54.2868
+  },
+  {
+    "timestamp": 1766610584,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 45.5512
+  },
+  {
+    "timestamp": 1766610524,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 44.7003
+  },
+  {
+    "timestamp": 1766610464,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 66.6141
+  },
+  {
+    "timestamp": 1766610404,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 11.3997
+  },
+  {
+    "timestamp": 1766610344,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 31.9422
+  },
+  {
+    "timestamp": 1766610284,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 1.8224
+  },
+  {
+    "timestamp": 1766610224,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 64.3571
+  },
+  {
+    "timestamp": 1766610164,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 50.7969
+  },
+  {
+    "timestamp": 1766610104,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 15.8236
+  },
+  {
+    "timestamp": 1766610044,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 19.0243
+  },
+  {
+    "timestamp": 1766609984,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 46.9428
+  },
+  {
+    "timestamp": 1766609924,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 25.2901
+  },
+  {
+    "timestamp": 1766609864,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 3.5607
+  },
+  {
+    "timestamp": 1766609804,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 1.0161
+  },
+  {
+    "timestamp": 1766609744,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 20.6343
+  },
+  {
+    "timestamp": 1766609684,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 46.912
+  },
+  {
+    "timestamp": 1766609624,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 88.1224
+  },
+  {
+    "timestamp": 1766609564,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 10.1223
+  },
+  {
+    "timestamp": 1766609504,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 92.1058
+  },
+  {
+    "timestamp": 1766609444,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 85.9732
+  },
+  {
+    "timestamp": 1766609384,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 79.8035
+  },
+  {
+    "timestamp": 1766609324,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 5.0049
+  },
+  {
+    "timestamp": 1766609264,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 41.4906
+  },
+  {
+    "timestamp": 1766609204,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 81.3021
+  },
+  {
+    "timestamp": 1766609144,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 42.4203
+  },
+  {
+    "timestamp": 1766609084,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 8.2411
+  },
+  {
+    "timestamp": 1766609024,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 54.6222
+  },
+  {
+    "timestamp": 1766608964,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 29.6957
+  },
+  {
+    "timestamp": 1766608904,
+    "ticker": "MSFT",
+    "method": "BalanceSheet",
+    "value": 4.7939
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "timestamp": "2025-12-09T13:57:19.397059",
+  "url": "embedded_example",
+  "banco": "NARANJA X",
+  "source_url": "embedded_example",
+  "currencies": {
+    "PESOS": [
+      {
+        "monto": null,
+        "plazo": "7 a 13 días",
+        "tna": 22.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "14 a 27 días",
+        "tna": 22.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      },
+      {
+        "monto": null,
+        "plazo": "28 días",
+        "tna": 25.0,
+        "tea": null,
+        "moneda": "PESOS",
+        "importe": null,
+        "intereses": null,
+        "vencimiento": null
+      }
+    ]
+  }
+}

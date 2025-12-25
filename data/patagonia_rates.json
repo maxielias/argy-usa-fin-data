@@ -1,0 +1,73 @@
+{
+  "timestamp": "2025-12-11T08:39:13.574097",
+  "banco": "PATAGONIA",
+  "source_url": "https://www.bancopatagonia.com.ar/personas/inversiones/docs/Tasas_Plazo_Fijo.pdf",
+  "rates": [
+    {
+      "plazo": "30-59 días",
+      "plazo_min": 30,
+      "plazo_max": 59,
+      "plazo_promedio": 44,
+      "tna": 23.0,
+      "tea": 25.59,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "05/12/2025"
+    },
+    {
+      "plazo": "60-89 días",
+      "plazo_min": 60,
+      "plazo_max": 89,
+      "plazo_promedio": 74,
+      "tna": 23.0,
+      "tea": 25.33,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "05/12/2025"
+    },
+    {
+      "plazo": "90-119 días",
+      "plazo_min": 90,
+      "plazo_max": 119,
+      "plazo_promedio": 104,
+      "tna": 22.0,
+      "tea": 23.89,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "05/12/2025"
+    },
+    {
+      "plazo": "120-149 días",
+      "plazo_min": 120,
+      "plazo_max": 149,
+      "plazo_promedio": 134,
+      "tna": 22.0,
+      "tea": 23.67,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "05/12/2025"
+    },
+    {
+      "plazo": "150-380 días",
+      "plazo_min": 150,
+      "plazo_max": 380,
+      "plazo_promedio": 265,
+      "tna": 22.0,
+      "tea": 23.44,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "05/12/2025"
+    },
+    {
+      "plazo": "180-380 días",
+      "plazo_min": 180,
+      "plazo_max": 380,
+      "plazo_promedio": 280,
+      "tna": 22.0,
+      "tea": 23.23,
+      "moneda": "PESOS",
+      "tipo": "Plazo Fijo",
+      "vigencia": "05/12/2025"
+    }
+  ]
+}

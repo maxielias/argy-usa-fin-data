@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": 1766614844,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 67.2945
+  },
+  {
+    "timestamp": 1766614784,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 1.3365
+  },
+  {
+    "timestamp": 1766614724,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 91.5755
+  },
+  {
+    "timestamp": 1766614664,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 7.0278
+  },
+  {
+    "timestamp": 1766614604,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 26.5758
+  },
+  {
+    "timestamp": 1766614544,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 72.2569
+  },
+  {
+    "timestamp": 1766614484,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 99.4827
+  },
+  {
+    "timestamp": 1766614424,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 87.4353
+  },
+  {
+    "timestamp": 1766614364,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 51.2762
+  },
+  {
+    "timestamp": 1766614304,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 94.972
+  },
+  {
+    "timestamp": 1766614244,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 74.0718
+  },
+  {
+    "timestamp": 1766614184,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 30.2355
+  },
+  {
+    "timestamp": 1766614124,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 1.512
+  },
+  {
+    "timestamp": 1766614064,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 34.5046
+  },
+  {
+    "timestamp": 1766614004,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 92.9897
+  },
+  {
+    "timestamp": 1766613944,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 46.8459
+  },
+  {
+    "timestamp": 1766613884,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 4.6441
+  },
+  {
+    "timestamp": 1766613824,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 49.1791
+  },
+  {
+    "timestamp": 1766613764,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 9.9706
+  },
+  {
+    "timestamp": 1766613704,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 23.471
+  },
+  {
+    "timestamp": 1766613644,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 75.5935
+  },
+  {
+    "timestamp": 1766613584,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 58.2423
+  },
+  {
+    "timestamp": 1766613524,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 17.0471
+  },
+  {
+    "timestamp": 1766613464,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 79.6151
+  },
+  {
+    "timestamp": 1766613404,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 7.0352
+  },
+  {
+    "timestamp": 1766613344,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 14.4338
+  },
+  {
+    "timestamp": 1766613284,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 68.3201
+  },
+  {
+    "timestamp": 1766613224,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 50.9739
+  },
+  {
+    "timestamp": 1766613164,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 67.0169
+  },
+  {
+    "timestamp": 1766613104,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 67.9373
+  },
+  {
+    "timestamp": 1766613044,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 76.9224
+  },
+  {
+    "timestamp": 1766612984,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 62.2944
+  },
+  {
+    "timestamp": 1766612924,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 98.5792
+  },
+  {
+    "timestamp": 1766612864,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 42.6755
+  },
+  {
+    "timestamp": 1766612804,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 97.8896
+  },
+  {
+    "timestamp": 1766612744,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 70.4422
+  },
+  {
+    "timestamp": 1766612684,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 57.2414
+  },
+  {
+    "timestamp": 1766612624,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 65.0876
+  },
+  {
+    "timestamp": 1766612564,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 62.4182
+  },
+  {
+    "timestamp": 1766612504,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 37.8116
+  },
+  {
+    "timestamp": 1766612444,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 10.8932
+  },
+  {
+    "timestamp": 1766612384,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 2.9818
+  },
+  {
+    "timestamp": 1766612324,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 51.4524
+  },
+  {
+    "timestamp": 1766612264,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 94.9453
+  },
+  {
+    "timestamp": 1766612204,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 85.7085
+  },
+  {
+    "timestamp": 1766612144,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 8.0596
+  },
+  {
+    "timestamp": 1766612084,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 81.7814
+  },
+  {
+    "timestamp": 1766612024,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 99.3329
+  },
+  {
+    "timestamp": 1766611964,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 61.1674
+  },
+  {
+    "timestamp": 1766611904,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 43.8793
+  },
+  {
+    "timestamp": 1766611844,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 52.2433
+  },
+  {
+    "timestamp": 1766611784,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 10.8266
+  },
+  {
+    "timestamp": 1766611724,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 17.2193
+  },
+  {
+    "timestamp": 1766611664,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 73.2991
+  },
+  {
+    "timestamp": 1766611604,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 49.2218
+  },
+  {
+    "timestamp": 1766611544,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 28.3037
+  },
+  {
+    "timestamp": 1766611484,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 17.8274
+  },
+  {
+    "timestamp": 1766611424,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 28.1011
+  },
+  {
+    "timestamp": 1766611364,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 92.0857
+  },
+  {
+    "timestamp": 1766611304,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 84.1455
+  },
+  {
+    "timestamp": 1766611244,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 74.6451
+  },
+  {
+    "timestamp": 1766611184,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 90.7621
+  },
+  {
+    "timestamp": 1766611124,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 12.2923
+  },
+  {
+    "timestamp": 1766611064,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 94.0949
+  },
+  {
+    "timestamp": 1766611004,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 78.1575
+  },
+  {
+    "timestamp": 1766610944,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 34.1046
+  },
+  {
+    "timestamp": 1766610884,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 20.8106
+  },
+  {
+    "timestamp": 1766610824,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 82.9377
+  },
+  {
+    "timestamp": 1766610764,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 74.4003
+  },
+  {
+    "timestamp": 1766610704,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 36.2354
+  },
+  {
+    "timestamp": 1766610644,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 65.0996
+  },
+  {
+    "timestamp": 1766610584,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 3.931
+  },
+  {
+    "timestamp": 1766610524,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 40.3622
+  },
+  {
+    "timestamp": 1766610464,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 96.1402
+  },
+  {
+    "timestamp": 1766610404,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 2.0572
+  },
+  {
+    "timestamp": 1766610344,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 16.4878
+  },
+  {
+    "timestamp": 1766610284,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 58.4256
+  },
+  {
+    "timestamp": 1766610224,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 7.0277
+  },
+  {
+    "timestamp": 1766610164,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 36.0247
+  },
+  {
+    "timestamp": 1766610104,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 71.8678
+  },
+  {
+    "timestamp": 1766610044,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 17.0799
+  },
+  {
+    "timestamp": 1766609984,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 18.3349
+  },
+  {
+    "timestamp": 1766609924,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 38.2088
+  },
+  {
+    "timestamp": 1766609864,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 60.1982
+  },
+  {
+    "timestamp": 1766609804,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 15.2335
+  },
+  {
+    "timestamp": 1766609744,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 44.2783
+  },
+  {
+    "timestamp": 1766609684,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 12.7147
+  },
+  {
+    "timestamp": 1766609624,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 4.5697
+  },
+  {
+    "timestamp": 1766609564,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 18.3959
+  },
+  {
+    "timestamp": 1766609504,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 37.3706
+  },
+  {
+    "timestamp": 1766609444,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 98.8891
+  },
+  {
+    "timestamp": 1766609384,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 5.4336
+  },
+  {
+    "timestamp": 1766609324,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 17.2556
+  },
+  {
+    "timestamp": 1766609264,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 96.317
+  },
+  {
+    "timestamp": 1766609204,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 97.8287
+  },
+  {
+    "timestamp": 1766609144,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 1.5337
+  },
+  {
+    "timestamp": 1766609084,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 7.5184
+  },
+  {
+    "timestamp": 1766609024,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 37.2152
+  },
+  {
+    "timestamp": 1766608964,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 89.2033
+  },
+  {
+    "timestamp": 1766608904,
+    "ticker": "AAPL",
+    "method": "analysisReport",
+    "value": 79.199
+  }
+]
